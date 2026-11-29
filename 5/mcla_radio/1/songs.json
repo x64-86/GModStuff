@@ -1,0 +1,1536 @@
+{
+ "v": 1,
+ "headroom_db": 10,
+ "variants": [
+  "clean",
+  "muffled"
+ ],
+ "genres": [
+  {
+   "id": 0,
+   "key": "music_genre_all",
+   "name": "ALL GENRES"
+  },
+  {
+   "id": 1,
+   "key": "music_genre_eclectic",
+   "name": "ECLECTIC"
+  },
+  {
+   "id": 2,
+   "key": "music_genre_electronic",
+   "name": "ELECTRONIC"
+  },
+  {
+   "id": 3,
+   "key": "music_genre_hardrock",
+   "name": "HARD ROCK"
+  },
+  {
+   "id": 4,
+   "key": "music_genre_hiphop",
+   "name": "HIP HOP"
+  },
+  {
+   "id": 5,
+   "key": "music_genre_rock",
+   "name": "ROCK"
+  },
+  {
+   "id": 6,
+   "key": "music_genre_techno",
+   "name": "TECHNO"
+  },
+  {
+   "id": 7,
+   "key": "music_genre_west_rap",
+   "name": "WEST COAST RAP"
+  }
+ ],
+ "songs": [
+  {
+   "i": 0,
+   "id": "music_hardrock_33hz_ifeelalive",
+   "title": "I FEEL ALIVE (MING MIX)",
+   "artist": "33 HZ",
+   "genres": [
+    3
+   ],
+   "secs": 301.713,
+   "clean": "000_clean.ogg",
+   "muffled": "000_muffled.ogg",
+   "bank": "MUSIC\\33HZ_IFEELALIVE",
+   "dlc": false
+  },
+  {
+   "i": 1,
+   "id": "music_hardrock_agentelf_lostincontrol",
+   "title": "LOST IN CONTROL",
+   "artist": "AGENT ELF",
+   "genres": [
+    3
+   ],
+   "secs": 245.416,
+   "clean": "001_clean.ogg",
+   "muffled": "001_muffled.ogg",
+   "bank": "MUSIC\\AGENTELF_LOSTINCONTROL",
+   "dlc": false
+  },
+  {
+   "i": 2,
+   "id": "music_hardrock_asilaydying_nothingleft",
+   "title": "NOTHING LEFT",
+   "artist": "AS I LAY DYING",
+   "genres": [
+    3
+   ],
+   "secs": 223.653,
+   "clean": "002_clean.ogg",
+   "muffled": "002_muffled.ogg",
+   "bank": "MUSIC\\ASILAYDYING_NOTHINGLEFT",
+   "dlc": false
+  },
+  {
+   "i": 3,
+   "id": "music_hardrock_darkermylove_waves",
+   "title": "WAVES",
+   "artist": "DARKER MY LOVE",
+   "genres": [
+    3
+   ],
+   "secs": 135.027,
+   "clean": "003_clean.ogg",
+   "muffled": "003_muffled.ogg",
+   "bank": "MUSIC\\DARKERMYLOVE_WAVES",
+   "dlc": false
+  },
+  {
+   "i": 4,
+   "id": "music_hardrock_disturbed_indestructible",
+   "title": "INDESTRUCTIBLE",
+   "artist": "DISTURBED",
+   "genres": [
+    3
+   ],
+   "secs": 232.71,
+   "clean": "004_clean.ogg",
+   "muffled": "004_muffled.ogg",
+   "bank": "MUSIC\\DISTURBED_INDESTRUCTIBLE",
+   "dlc": false
+  },
+  {
+   "i": 5,
+   "id": "music_hardrock_evilnine_twisttheknife",
+   "title": "TWIST THE KNIFE",
+   "artist": "EVIL NINE FEAT. EMILY BREEZE",
+   "genres": [
+    3
+   ],
+   "secs": 206.187,
+   "clean": "005_clean.ogg",
+   "muffled": "005_muffled.ogg",
+   "bank": "MUSIC\\EVILNINE_TWISTTHEKNIFE",
+   "dlc": false
+  },
+  {
+   "i": 6,
+   "id": "music_hardrock_feeder_missyou",
+   "title": "MISS YOU",
+   "artist": "FEEDER",
+   "genres": [
+    3
+   ],
+   "secs": 179.117,
+   "clean": "006_clean.ogg",
+   "muffled": "006_muffled.ogg",
+   "bank": "MUSIC\\FEEDER_MISSYOU",
+   "dlc": false
+  },
+  {
+   "i": 7,
+   "id": "music_hardrock_nin_1000000",
+   "title": "1,000,000",
+   "artist": "NIN",
+   "genres": [
+    3
+   ],
+   "secs": 176.762,
+   "clean": "007_clean.ogg",
+   "muffled": "007_muffled.ogg",
+   "bank": "MUSIC\\NIN_1000000",
+   "dlc": false
+  },
+  {
+   "i": 8,
+   "id": "music_hardrock_nin_discipline",
+   "title": "DISCIPLINE",
+   "artist": "NIN",
+   "genres": [
+    3
+   ],
+   "secs": 259.184,
+   "clean": "008_clean.ogg",
+   "muffled": "008_muffled.ogg",
+   "bank": "MUSIC\\NIN_DISCIPLINE",
+   "dlc": false
+  },
+  {
+   "i": 9,
+   "id": "music_hardrock_shinedown_cryforhelp",
+   "title": "CRY FOR HELP",
+   "artist": "SHINEDOWN",
+   "genres": [
+    3
+   ],
+   "secs": 198.245,
+   "clean": "009_clean.ogg",
+   "muffled": "009_muffled.ogg",
+   "bank": "MUSIC\\SHINEDOWN_CRYFORHELP",
+   "dlc": false
+  },
+  {
+   "i": 10,
+   "id": "music_hardrock_thefever_eyesontheroad",
+   "title": "EYES ON THE ROAD",
+   "artist": "THE FEVER",
+   "genres": [
+    3
+   ],
+   "secs": 147.841,
+   "clean": "010_clean.ogg",
+   "muffled": "010_muffled.ogg",
+   "bank": "MUSIC\\THEFEVER_EYESONTHEROAD",
+   "dlc": false
+  },
+  {
+   "i": 11,
+   "id": "music_hardrock_thesubways_kalifornia",
+   "title": "KALIFORNIA",
+   "artist": "THE SUBWAYS",
+   "genres": [
+    3
+   ],
+   "secs": 173.522,
+   "clean": "011_clean.ogg",
+   "muffled": "011_muffled.ogg",
+   "bank": "MUSIC\\THESUBWAYS_KALIFORNIA",
+   "dlc": false
+  },
+  {
+   "i": 12,
+   "id": "music_hardrock_thevines_getout",
+   "title": "GET OUT",
+   "artist": "THE VINES",
+   "genres": [
+    3
+   ],
+   "secs": 126.154,
+   "clean": "012_clean.ogg",
+   "muffled": "012_muffled.ogg",
+   "bank": "MUSIC\\THEVINES_GETOUT",
+   "dlc": false
+  },
+  {
+   "i": 13,
+   "id": "music_hardrock_wearewolves_psychickids",
+   "title": "PSYCHIC KIDS",
+   "artist": "WE ARE WOLVES",
+   "genres": [
+    3
+   ],
+   "secs": 253.397,
+   "clean": "013_clean.ogg",
+   "muffled": "013_muffled.ogg",
+   "bank": "MUSIC\\WEAREWOLVES_PSYCHICKIDS",
+   "dlc": false
+  },
+  {
+   "i": 14,
+   "id": "music_rock_beck_timebomb",
+   "title": "TIMEBOMB",
+   "artist": "BECK",
+   "genres": [
+    5
+   ],
+   "secs": 167.826,
+   "clean": "014_clean.ogg",
+   "muffled": "014_muffled.ogg",
+   "bank": "MUSIC\\BECK_TIMEBOMB",
+   "dlc": false
+  },
+  {
+   "i": 15,
+   "id": "music_rock_blackkids_partietraumatic",
+   "title": "PARTIE TRAUMATIC",
+   "artist": "BLACK KIDS",
+   "genres": [
+    5
+   ],
+   "secs": 162.122,
+   "clean": "015_clean.ogg",
+   "muffled": "015_muffled.ogg",
+   "bank": "MUSIC\\BLACKKIDS_PARTIETRAUMATIC",
+   "dlc": false
+  },
+  {
+   "i": 16,
+   "id": "music_rock_blocparty_mercury",
+   "title": "MERCURY",
+   "artist": "BLOC PARTY",
+   "genres": [
+    5
+   ],
+   "secs": 216.082,
+   "clean": "016_clean.ogg",
+   "muffled": "016_muffled.ogg",
+   "bank": "MUSIC\\BLOCPARTY_MERCURY",
+   "dlc": false
+  },
+  {
+   "i": 17,
+   "id": "music_rock_css_ratisdead",
+   "title": "RAT IS DEAD",
+   "artist": "CSS",
+   "genres": [
+    5
+   ],
+   "secs": 197.195,
+   "clean": "017_clean.ogg",
+   "muffled": "017_muffled.ogg",
+   "bank": "MUSIC\\CSS_RATISDEAD",
+   "dlc": false
+  },
+  {
+   "i": 18,
+   "id": "music_rock_dukesofwindsor_inthewild",
+   "title": "IN THE WILD",
+   "artist": "DUKES OF WINDSOR",
+   "genres": [
+    5
+   ],
+   "secs": 154.997,
+   "clean": "018_clean.ogg",
+   "muffled": "018_muffled.ogg",
+   "bank": "MUSIC\\DUKESOFWINDSOR_INTHEWILD",
+   "dlc": false
+  },
+  {
+   "i": 19,
+   "id": "music_rock_eaglesofdeathmetal_iwannabeinla",
+   "title": "WANNABE IN L.A.",
+   "artist": "EAGLES OF DEATH METAL",
+   "genres": [
+    5
+   ],
+   "secs": 122.006,
+   "clean": "019_clean.ogg",
+   "muffled": "019_muffled.ogg",
+   "bank": "MUSIC\\EAGLESOFDEATHMETAL_IWANNABEINLA",
+   "dlc": false
+  },
+  {
+   "i": 20,
+   "id": "music_rock_foals_mathletics",
+   "title": "MATHLETICS",
+   "artist": "FOALS",
+   "genres": [
+    5
+   ],
+   "secs": 187.915,
+   "clean": "020_clean.ogg",
+   "muffled": "020_muffled.ogg",
+   "bank": "MUSIC\\FOALS_MATHLETICS",
+   "dlc": false
+  },
+  {
+   "i": 21,
+   "id": "music_rock_gliss_bluesky",
+   "title": "BLUE SKY",
+   "artist": "GLISS",
+   "genres": [
+    5
+   ],
+   "secs": 187.641,
+   "clean": "021_clean.ogg",
+   "muffled": "021_muffled.ogg",
+   "bank": "MUSIC\\GLISS_BLUESKY",
+   "dlc": false
+  },
+  {
+   "i": 22,
+   "id": "music_rock_mgmt_electricfeel",
+   "title": "ELECTRIC FEEL (JUSTICE REMIX)",
+   "artist": "MGMT",
+   "genres": [
+    5
+   ],
+   "secs": 305.173,
+   "clean": "022_clean.ogg",
+   "muffled": "022_muffled.ogg",
+   "bank": "MUSIC\\MGMT_ELECTRICFEEL",
+   "dlc": false
+  },
+  {
+   "i": 23,
+   "id": "music_rock_noage_sleeperhold",
+   "title": "SLEEPER HOLD",
+   "artist": "NO AGE",
+   "genres": [
+    5
+   ],
+   "secs": 145.823,
+   "clean": "023_clean.ogg",
+   "muffled": "023_muffled.ogg",
+   "bank": "MUSIC\\NOAGE_SLEEPERHOLD",
+   "dlc": false
+  },
+  {
+   "i": 24,
+   "id": "music_rock_primalscream_suicidebomb",
+   "title": "SUICIDE BOMB",
+   "artist": "PRIMAL SCREAM",
+   "genres": [
+    5
+   ],
+   "secs": 312.086,
+   "clean": "024_clean.ogg",
+   "muffled": "024_muffled.ogg",
+   "bank": "MUSIC\\PRIMALSCREAM_SUICIDEBOMB",
+   "dlc": false
+  },
+  {
+   "i": 25,
+   "id": "music_rock_socialdistortion_reachforthesky",
+   "title": "REACH FOR THE SKY",
+   "artist": "SOCIAL DISTORTION",
+   "genres": [
+    5
+   ],
+   "secs": 201.131,
+   "clean": "025_clean.ogg",
+   "muffled": "025_muffled.ogg",
+   "bank": "MUSIC\\SOCIALDISTORTION_REACHFORTHESKY",
+   "dlc": false
+  },
+  {
+   "i": 26,
+   "id": "music_rock_thewhip_trash",
+   "title": "TRASH",
+   "artist": "THE WHIP",
+   "genres": [
+    5
+   ],
+   "secs": 379.819,
+   "clean": "026_clean.ogg",
+   "muffled": "026_muffled.ogg",
+   "bank": "MUSIC\\THEWHIP_TRASH",
+   "dlc": false
+  },
+  {
+   "i": 27,
+   "id": "music_rock_tillyandthewall_potkettleblack",
+   "title": "POT KETTLE BLACK",
+   "artist": "TILLY AND THE WALL",
+   "genres": [
+    5
+   ],
+   "secs": 170.397,
+   "clean": "027_clean.ogg",
+   "muffled": "027_muffled.ogg",
+   "bank": "MUSIC\\TILLYANDTHEWALL_POTKETTLEBLACK",
+   "dlc": false
+  },
+  {
+   "i": 28,
+   "id": "music_rock_youngandrestless_policepolice",
+   "title": "POLICE POLICE",
+   "artist": "YOUNG & RESTLESS",
+   "genres": [
+    5
+   ],
+   "secs": 242.115,
+   "clean": "028_clean.ogg",
+   "muffled": "028_muffled.ogg",
+   "bank": "MUSIC\\YOUNGANDRESTLESS_POLICEPOLICE",
+   "dlc": false
+  },
+  {
+   "i": 29,
+   "id": "music_electronic_digitalism_idealistic",
+   "title": "IDEALISTIC",
+   "artist": "DIGITALISM",
+   "genres": [
+    2
+   ],
+   "secs": 224.893,
+   "clean": "029_clean.ogg",
+   "muffled": "029_muffled.ogg",
+   "bank": "MUSIC\\DIGITALISM_IDEALISTIC",
+   "dlc": false
+  },
+  {
+   "i": 30,
+   "id": "music_electronic_diploftryerye_wassup",
+   "title": "WASSUP (CROOKERS REMIX)",
+   "artist": "DIPLO FEAT. RYE RYE",
+   "genres": [
+    2
+   ],
+   "secs": 178.625,
+   "clean": "030_clean.ogg",
+   "muffled": "030_muffled.ogg",
+   "bank": "MUSIC\\DIPLOFTRYERYE_WASSUP",
+   "dlc": false
+  },
+  {
+   "i": 31,
+   "id": "music_electronic_evilnine_setitoff",
+   "title": "SET IT OFF",
+   "artist": "EVIL NINE FEAT. BEANS",
+   "genres": [
+    2
+   ],
+   "secs": 229.102,
+   "clean": "031_clean.ogg",
+   "muffled": "031_muffled.ogg",
+   "bank": "MUSIC\\EVILNINE_SETITOFF",
+   "dlc": false
+  },
+  {
+   "i": 32,
+   "id": "music_electronic_holyfuck_royalgregory",
+   "title": "ROYAL GREGORY",
+   "artist": "HOLY F---",
+   "genres": [
+    2
+   ],
+   "secs": 219.847,
+   "clean": "032_clean.ogg",
+   "muffled": "032_muffled.ogg",
+   "bank": "MUSIC\\HOLYFUCK_ROYALGREGORY",
+   "dlc": false
+  },
+  {
+   "i": 33,
+   "id": "music_electronic_kidcudi_daynnite",
+   "title": "DAY 'N' NITE (CROOKERS REMIX)",
+   "artist": "KID CUDI",
+   "genres": [
+    2
+   ],
+   "secs": 228.938,
+   "clean": "033_clean.ogg",
+   "muffled": "033_muffled.ogg",
+   "bank": "MUSIC\\KIDCUDI_DAYNNITE",
+   "dlc": false
+  },
+  {
+   "i": 34,
+   "id": "music_electronic_kim_wetandwildedit",
+   "title": "WET & WILD",
+   "artist": "K.I.M.",
+   "genres": [
+    2
+   ],
+   "secs": 246.758,
+   "clean": "034_clean.ogg",
+   "muffled": "034_muffled.ogg",
+   "bank": "MUSIC\\KIM_WETANDWILDEDIT",
+   "dlc": false
+  },
+  {
+   "i": 35,
+   "id": "music_electronic_kudu_letsfinish",
+   "title": "LET'S FINISH (SINDEN REMIX)",
+   "artist": "KUDU",
+   "genres": [
+    2
+   ],
+   "secs": 233.386,
+   "clean": "035_clean.ogg",
+   "muffled": "035_muffled.ogg",
+   "bank": "MUSIC\\KUDU_LETSFINISH",
+   "dlc": false
+  },
+  {
+   "i": 36,
+   "id": "music_electronic_mattherdman_wastedintellect",
+   "title": "WASTED INTELLECT",
+   "artist": "MATT HERDMAN",
+   "genres": [
+    2
+   ],
+   "secs": 154.288,
+   "clean": "036_clean.ogg",
+   "muffled": "036_muffled.ogg",
+   "bank": "MUSIC\\MATTHERDMAN_WASTEDINTELLECT",
+   "dlc": false
+  },
+  {
+   "i": 37,
+   "id": "music_electronic_santogold_lesartistes",
+   "title": "L.E.S. ARTISTES (SWITCH REMIX)",
+   "artist": "SANTOGOLD",
+   "genres": [
+    2
+   ],
+   "secs": 214.142,
+   "clean": "037_clean.ogg",
+   "muffled": "037_muffled.ogg",
+   "bank": "MUSIC\\SANTOGOLD_LESARTISTES",
+   "dlc": false
+  },
+  {
+   "i": 38,
+   "id": "music_electronic_sebastiaan_momy",
+   "title": "MOMY",
+   "artist": "SEBASTIAN",
+   "genres": [
+    2
+   ],
+   "secs": 190.764,
+   "clean": "038_clean.ogg",
+   "muffled": "038_muffled.ogg",
+   "bank": "MUSIC\\SEBASTIAAN_MOMY",
+   "dlc": false
+  },
+  {
+   "i": 39,
+   "id": "music_electronic_southrakkascrew_madagain",
+   "title": "MAD AGAIN (BOY 8 BIT REMIX)",
+   "artist": "SOUTH RAKKAS CREW",
+   "genres": [
+    2
+   ],
+   "secs": 183.839,
+   "clean": "039_clean.ogg",
+   "muffled": "039_muffled.ogg",
+   "bank": "MUSIC\\SOUTHRAKKASCREW_MADAGAIN",
+   "dlc": false
+  },
+  {
+   "i": 40,
+   "id": "music_electronic_thechemicalbrothers_midnightmadness",
+   "title": "MIDNIGHT MADNESS",
+   "artist": "THE CHEMICAL BROTHERS",
+   "genres": [
+    2
+   ],
+   "secs": 190.499,
+   "clean": "040_clean.ogg",
+   "muffled": "040_muffled.ogg",
+   "bank": "MUSIC\\CHEMICALBROTHERS_MIDNIGHTMADNESS",
+   "dlc": false
+  },
+  {
+   "i": 41,
+   "id": "music_electronic_thepresets_kickingandscreaming",
+   "title": "KICKING AND SCREAMING",
+   "artist": "THE PRESETS",
+   "genres": [
+    2
+   ],
+   "secs": 201.031,
+   "clean": "041_clean.ogg",
+   "muffled": "041_muffled.ogg",
+   "bank": "MUSIC\\THEPRESETS_KICKINGANDSCREAMING",
+   "dlc": false
+  },
+  {
+   "i": 42,
+   "id": "music_electronic_wolfcub_targets",
+   "title": "TARGETS (MINOTAUR SHOCK REMIX)",
+   "artist": "WOLF & CUB",
+   "genres": [
+    2
+   ],
+   "secs": 197.416,
+   "clean": "042_clean.ogg",
+   "muffled": "042_muffled.ogg",
+   "bank": "MUSIC\\WOLFCUB_TARGETS",
+   "dlc": false
+  },
+  {
+   "i": 43,
+   "id": "music_electronic_wolfganggartner_montezuma",
+   "title": "MONTEZUMA",
+   "artist": "WOLFGANG GARTNER",
+   "genres": [
+    2
+   ],
+   "secs": 246.999,
+   "clean": "043_clean.ogg",
+   "muffled": "043_muffled.ogg",
+   "bank": "MUSIC\\WOLFGANGGARTNER_MONTEZUMA",
+   "dlc": false
+  },
+  {
+   "i": 44,
+   "id": "music_electronic_wolfganggartner_squares",
+   "title": "SQUARES",
+   "artist": "WOLFGANG GARTNER",
+   "genres": [
+    2
+   ],
+   "secs": 169.0,
+   "clean": "044_clean.ogg",
+   "muffled": "044_muffled.ogg",
+   "bank": "MUSIC\\JOEYYOUNGMAN_SQUARES",
+   "dlc": false
+  },
+  {
+   "i": 45,
+   "id": "music_techno_alexdolby_smokinmountain",
+   "title": "SMOKIN MOUNTAIN",
+   "artist": "ALEX DOLBY",
+   "genres": [
+    6
+   ],
+   "secs": 229.465,
+   "clean": "045_clean.ogg",
+   "muffled": "045_muffled.ogg",
+   "bank": "MUSIC\\ALEXDOLBY_SMOKINMOUNTAIN",
+   "dlc": false
+  },
+  {
+   "i": 46,
+   "id": "music_techno_alexgopher_belmondo",
+   "title": "BELMONDO (THE SUBS EXCALIBUR REMIX)",
+   "artist": "ALEX GOPHER",
+   "genres": [
+    6
+   ],
+   "secs": 255.713,
+   "clean": "046_clean.ogg",
+   "muffled": "046_muffled.ogg",
+   "bank": "MUSIC\\ALEXGOPHER_BELMONDO",
+   "dlc": false
+  },
+  {
+   "i": 47,
+   "id": "music_techno_alexgopher_dust",
+   "title": "DUST",
+   "artist": "ALEX GOPHER",
+   "genres": [
+    6
+   ],
+   "secs": 230.644,
+   "clean": "047_clean.ogg",
+   "muffled": "047_muffled.ogg",
+   "bank": "MUSIC\\ALEXGOPHER_DUST",
+   "dlc": false
+  },
+  {
+   "i": 48,
+   "id": "music_techno_dataworx_focus",
+   "title": "FOCUS",
+   "artist": "DATAWORX",
+   "genres": [
+    6
+   ],
+   "secs": 254.887,
+   "clean": "048_clean.ogg",
+   "muffled": "048_muffled.ogg",
+   "bank": "MUSIC\\DATAWORX_FOCUS",
+   "dlc": false
+  },
+  {
+   "i": 49,
+   "id": "music_techno_franzandshape_acceleration",
+   "title": "ACCELERATION",
+   "artist": "FRANZ & SHAPE",
+   "genres": [
+    6
+   ],
+   "secs": 188.035,
+   "clean": "049_clean.ogg",
+   "muffled": "049_muffled.ogg",
+   "bank": "MUSIC\\FRANZANDSHAPE_ACCELERATION",
+   "dlc": false
+  },
+  {
+   "i": 50,
+   "id": "music_techno_johnacquavivaandoliviergiacomotto_sofaking",
+   "title": "SOFA KING (FRESCO REMIX)",
+   "artist": "JOHN ACQUAVIVA & OLIVIER GIACOMOTTO",
+   "genres": [
+    6
+   ],
+   "secs": 184.598,
+   "clean": "050_clean.ogg",
+   "muffled": "050_muffled.ogg",
+   "bank": "MUSIC\\JOHNACQUAVIVAANDOLIVIERGIACOMOTTO_SOFAKING",
+   "dlc": false
+  },
+  {
+   "i": 51,
+   "id": "music_techno_johnacquavivaandoliviergiacomotto_toocool4skool",
+   "title": "TOO COOL 4 SKOOL (JONNY LEXXS REMIX)",
+   "artist": "JOHN ACQUAVIVA & OLIVIER GIACOMOTTO",
+   "genres": [
+    6
+   ],
+   "secs": 198.267,
+   "clean": "051_clean.ogg",
+   "muffled": "051_muffled.ogg",
+   "bank": "MUSIC\\JOHNACQUAVIVAANDOLIVIERGIACOMOTTO_TOOCOOL4SKOOL",
+   "dlc": false
+  },
+  {
+   "i": 52,
+   "id": "music_techno_johnacquavivaandoliviergiacomottoe_gooddopaminermx",
+   "title": "GOOD (DOPAMINE REMIX)",
+   "artist": "JOHN ACQUAVIVA & OLIVIER GIACOMOTTO",
+   "genres": [
+    6
+   ],
+   "secs": 198.42,
+   "clean": "052_clean.ogg",
+   "muffled": "052_muffled.ogg",
+   "bank": "MUSIC\\JOHNACQUAVIVAANDOLIVIERGIACOMOTTOE_GOODDOPAMINERMX",
+   "dlc": false
+  },
+  {
+   "i": 53,
+   "id": "music_techno_kavinsky_wayfarer",
+   "title": "WAYFARER",
+   "artist": "KAVINSKY",
+   "genres": [
+    6
+   ],
+   "secs": 224.915,
+   "clean": "053_clean.ogg",
+   "muffled": "053_muffled.ogg",
+   "bank": "MUSIC\\KAVINSKY_WAYFARER",
+   "dlc": false
+  },
+  {
+   "i": 54,
+   "id": "music_techno_kiddub_futureshock",
+   "title": "FUTURE SHOCK (JOHN ACQUAVIVA EDIT)",
+   "artist": "KID DUB",
+   "genres": [
+    6
+   ],
+   "secs": 224.992,
+   "clean": "054_clean.ogg",
+   "muffled": "054_muffled.ogg",
+   "bank": "MUSIC\\KIDDUB_FUTURESHOCK",
+   "dlc": false
+  },
+  {
+   "i": 55,
+   "id": "music_techno_modeselektor_theblackblock",
+   "title": "THE BLACK BLOCK",
+   "artist": "MODESELEKTOR",
+   "genres": [
+    6
+   ],
+   "secs": 178.599,
+   "clean": "055_clean.ogg",
+   "muffled": "055_muffled.ogg",
+   "bank": "MUSIC\\MODESELEKTOR_THEBLACKBLOCK",
+   "dlc": false
+  },
+  {
+   "i": 56,
+   "id": "music_techno_modeselektor_thewhiteflash",
+   "title": "THE WHITE FLASH (TRENTEMOLLER REMIX)",
+   "artist": "MODESELEKTOR FEAT. THOM YORKE",
+   "genres": [
+    6
+   ],
+   "secs": 317.49,
+   "clean": "056_clean.ogg",
+   "muffled": "056_muffled.ogg",
+   "bank": "MUSIC\\MODESELEKTOR_THEWHITEFLASH",
+   "dlc": false
+  },
+  {
+   "i": 57,
+   "id": "music_techno_oliviergiacomotto_wasabiontop",
+   "title": "WASABI ON TOP",
+   "artist": "OLIVIER GIACOMOTTO",
+   "genres": [
+    6
+   ],
+   "secs": 209.974,
+   "clean": "057_clean.ogg",
+   "muffled": "057_muffled.ogg",
+   "bank": "MUSIC\\OLIVIERGIACOMOTTO_WASABIONTOP",
+   "dlc": false
+  },
+  {
+   "i": 58,
+   "id": "music_hiphop_dopenixon_thewaitisover",
+   "title": "THE WAIT IS OVER",
+   "artist": "DOAP NIXON",
+   "genres": [
+    4
+   ],
+   "secs": 216.364,
+   "clean": "058_clean.ogg",
+   "muffled": "058_muffled.ogg",
+   "bank": "MUSIC\\DOPENIXON_THEWAITISOVER",
+   "dlc": false
+  },
+  {
+   "i": 59,
+   "id": "music_hiphop_evilnine_crooked",
+   "title": "CROOKED",
+   "artist": "EVIL NINE FEAT. AESOP ROCK",
+   "genres": [
+    4
+   ],
+   "secs": 225.911,
+   "clean": "059_clean.ogg",
+   "muffled": "059_muffled.ogg",
+   "bank": "MUSIC\\EVILNINE_CROOKED",
+   "dlc": false
+  },
+  {
+   "i": 60,
+   "id": "music_hiphop_getcool_go",
+   "title": "GO",
+   "artist": "GET COOL",
+   "genres": [
+    4
+   ],
+   "secs": 217.268,
+   "clean": "060_clean.ogg",
+   "muffled": "060_muffled.ogg",
+   "bank": "MUSIC\\GETCOOL_GO",
+   "dlc": false
+  },
+  {
+   "i": 61,
+   "id": "music_hiphop_gunit_straightouttasouthside",
+   "title": "STRAIGHT OUTTA SOUTHSIDE",
+   "artist": "G UNIT",
+   "genres": [
+    4
+   ],
+   "secs": 145.775,
+   "clean": "061_clean.ogg",
+   "muffled": "061_muffled.ogg",
+   "bank": "MUSIC\\GUNIT_STRAIGHTOUTTASOUTHSIDE",
+   "dlc": false
+  },
+  {
+   "i": 62,
+   "id": "music_hiphop_jmill_likedat",
+   "title": "LIKE DAT",
+   "artist": "J MILL",
+   "genres": [
+    4
+   ],
+   "secs": 257.358,
+   "clean": "062_clean.ogg",
+   "muffled": "062_muffled.ogg",
+   "bank": "MUSIC\\JMILL_LIKEDAT_CLEAN",
+   "dlc": false
+  },
+  {
+   "i": 63,
+   "id": "music_hiphop_kidzinthehall_drivingdowntheblock",
+   "title": "DRIVING DOWN THE BLOCK (LOW END THEORY)",
+   "artist": "KIDZ IN THE HALL FEAT. MASTA ACE",
+   "genres": [
+    4
+   ],
+   "secs": 243.307,
+   "clean": "063_clean.ogg",
+   "muffled": "063_muffled.ogg",
+   "bank": "MUSIC\\KIDZINTHEHALL_DRIVINGDOWNTHEBLOCK",
+   "dlc": false
+  },
+  {
+   "i": 64,
+   "id": "music_hiphop_maino_hihater",
+   "title": "HI HATER",
+   "artist": "MAINO",
+   "genres": [
+    4
+   ],
+   "secs": 216.752,
+   "clean": "064_clean.ogg",
+   "muffled": "064_muffled.ogg",
+   "bank": "MUSIC\\MAINO_HIHATER",
+   "dlc": false
+  },
+  {
+   "i": 65,
+   "id": "music_hiphop_nas_hero",
+   "title": "HERO",
+   "artist": "NAS FEAT. KERI HILSON",
+   "genres": [
+    4
+   ],
+   "secs": 204.614,
+   "clean": "065_clean.ogg",
+   "muffled": "065_muffled.ogg",
+   "bank": "MUSIC\\NAS_HERO",
+   "dlc": false
+  },
+  {
+   "i": 66,
+   "id": "music_hiphop_nas_slyfox",
+   "title": "SLY FOX",
+   "artist": "NAS",
+   "genres": [
+    4
+   ],
+   "secs": 225.93,
+   "clean": "066_clean.ogg",
+   "muffled": "066_muffled.ogg",
+   "bank": "MUSIC\\NAS_SLYFOX",
+   "dlc": false
+  },
+  {
+   "i": 67,
+   "id": "music_hiphop_reks_allinone",
+   "title": "ALL IN ONE",
+   "artist": "REKS",
+   "genres": [
+    4
+   ],
+   "secs": 222.0,
+   "clean": "067_clean.ogg",
+   "muffled": "067_muffled.ogg",
+   "bank": "MUSIC\\REKS_ALLINONE",
+   "dlc": false
+  },
+  {
+   "i": 68,
+   "id": "music_hiphop_techn9ne_everybodymove",
+   "title": "EVERYBODY MOVE",
+   "artist": "TECH N9NE",
+   "genres": [
+    4
+   ],
+   "secs": 217.56,
+   "clean": "068_clean.ogg",
+   "muffled": "068_muffled.ogg",
+   "bank": "MUSIC\\TECHN9NE_EVERYBODYMOVE",
+   "dlc": false
+  },
+  {
+   "i": 69,
+   "id": "music_hiphop_thecoolkids_whatitis",
+   "title": "WHAT IT IS",
+   "artist": "THE COOL KIDS",
+   "genres": [
+    4
+   ],
+   "secs": 147.73,
+   "clean": "069_clean.ogg",
+   "muffled": "069_muffled.ogg",
+   "bank": "MUSIC\\THECOOLKIDS_WHATITIS",
+   "dlc": false
+  },
+  {
+   "i": 70,
+   "id": "music_hiphop_youngjeezy_puton",
+   "title": "PUT ON",
+   "artist": "YOUNG JEEZY FEAT. KANYE WEST",
+   "genres": [
+    4
+   ],
+   "secs": 254.752,
+   "clean": "070_clean.ogg",
+   "muffled": "070_muffled.ogg",
+   "bank": "MUSIC\\YOUNGJEEZY_PUTON",
+   "dlc": false
+  },
+  {
+   "i": 71,
+   "id": "music_westcoastrap_akwid_nohaymanera",
+   "title": "NO HAY MANERA (JASON ROBERTS REMIX)",
+   "artist": "AKWID",
+   "genres": [
+    7
+   ],
+   "secs": 199.413,
+   "clean": "071_clean.ogg",
+   "muffled": "071_muffled.ogg",
+   "bank": "MUSIC\\AKWID_NOHAYMANERA",
+   "dlc": false
+  },
+  {
+   "i": 72,
+   "id": "music_westcoastrap_bishoplamont_citylights",
+   "title": "CITY LIGHTS",
+   "artist": "BISHOP LAMONT FEAT. THE NEW ROYALES",
+   "genres": [
+    7
+   ],
+   "secs": 234.196,
+   "clean": "072_clean.ogg",
+   "muffled": "072_muffled.ogg",
+   "bank": "MUSIC\\BISHOPLAMONT_CITYLIGHTS",
+   "dlc": false
+  },
+  {
+   "i": 73,
+   "id": "music_westcoastrap_busyp_toprotectandentertain",
+   "title": "TO PROTECT AND ENTERTAIN",
+   "artist": "BUSY P FEAT. MURS",
+   "genres": [
+    7
+   ],
+   "secs": 173.679,
+   "clean": "073_clean.ogg",
+   "muffled": "073_muffled.ogg",
+   "bank": "MUSIC\\BUSYP_TOPROTECTANDENTERTAIN",
+   "dlc": false
+  },
+  {
+   "i": 74,
+   "id": "music_westcoastrap_djfellifel_getbuckinhere",
+   "title": "GET BUCK IN HERE",
+   "artist": "DJ FELLI FEL",
+   "genres": [
+    7
+   ],
+   "secs": 210.129,
+   "clean": "074_clean.ogg",
+   "muffled": "074_muffled.ogg",
+   "bank": "MUSIC\\DJFELLIFEL_GETBUCKINHERE",
+   "dlc": false
+  },
+  {
+   "i": 75,
+   "id": "music_westcoastrap_evidence_letyourselfgo",
+   "title": "LET YOURSELF GO",
+   "artist": "EVIDENCE",
+   "genres": [
+    7
+   ],
+   "secs": 202.769,
+   "clean": "075_clean.ogg",
+   "muffled": "075_muffled.ogg",
+   "bank": "MUSIC\\EVIDENCE_LETYOURSELFGO",
+   "dlc": false
+  },
+  {
+   "i": 76,
+   "id": "music_westcoastrap_icecube_gangstarapmademedoit",
+   "title": "GANGSTA RAP MADE ME DO IT",
+   "artist": "ICE CUBE",
+   "genres": [
+    7
+   ],
+   "secs": 282.753,
+   "clean": "076_clean.ogg",
+   "muffled": "076_muffled.ogg",
+   "bank": "MUSIC\\ICECUBE_GANGSTARAPMADEMEDOIT",
+   "dlc": false
+  },
+  {
+   "i": 77,
+   "id": "music_westcoastrap_murs_lookingfly",
+   "title": "LOOKING FLY",
+   "artist": "MURS FEAT. WILL.I.AM",
+   "genres": [
+    7
+   ],
+   "secs": 249.62,
+   "clean": "077_clean.ogg",
+   "muffled": "077_muffled.ogg",
+   "bank": "MUSIC\\MURS_LOOKINGFLY",
+   "dlc": false
+  },
+  {
+   "i": 78,
+   "id": "music_westcoastrap_ozomatli_cityofangels",
+   "title": "CITY OF ANGELS",
+   "artist": "OZOMATLI",
+   "genres": [
+    7
+   ],
+   "secs": 192.28,
+   "clean": "078_clean.ogg",
+   "muffled": "078_muffled.ogg",
+   "bank": "MUSIC\\OZOMATLI_CITYOFANGELS",
+   "dlc": false
+  },
+  {
+   "i": 79,
+   "id": "music_westcoastrap_randamluck_12hitem",
+   "title": "1,2 HIT 'EM",
+   "artist": "RANDAM LUCK",
+   "genres": [
+    7
+   ],
+   "secs": 200.664,
+   "clean": "079_clean.ogg",
+   "muffled": "079_muffled.ogg",
+   "bank": "MUSIC\\RANDAMLUCK_12HITEM",
+   "dlc": false
+  },
+  {
+   "i": 80,
+   "id": "music_westcoastrap_snoopdogg_pressplay",
+   "title": "PRESS PLAY",
+   "artist": "SNOOP DOGG FEAT. KURUPT",
+   "genres": [
+    7
+   ],
+   "secs": 228.84,
+   "clean": "080_clean.ogg",
+   "muffled": "080_muffled.ogg",
+   "bank": "MUSIC\\SNOOPDOGG_PRESSPLAY",
+   "dlc": false
+  },
+  {
+   "i": 81,
+   "id": "music_westcoastrap_thegame_bigdreams",
+   "title": "BIG DREAMS",
+   "artist": "THE GAME",
+   "genres": [
+    7
+   ],
+   "secs": 271.302,
+   "clean": "081_clean.ogg",
+   "muffled": "081_muffled.ogg",
+   "bank": "MUSIC\\THEGAME_BIGDREAMS",
+   "dlc": false
+  },
+  {
+   "i": 82,
+   "id": "music_westcoastrap_tooshort_keepbouncin",
+   "title": "KEEP BOUNCIN'",
+   "artist": "TOO $HORT FEAT. SNOOP DOGG & WILL.I.AM",
+   "genres": [
+    7
+   ],
+   "secs": 249.089,
+   "clean": "082_clean.ogg",
+   "muffled": "082_muffled.ogg",
+   "bank": "MUSIC\\TOOSHORT_KEEPBOUNCIN",
+   "dlc": false
+  },
+  {
+   "i": 83,
+   "id": "music_westcoastrap_wc_westcoastvoodoo",
+   "title": "WEST COAST VOODOO",
+   "artist": "WC",
+   "genres": [
+    7
+   ],
+   "secs": 200.882,
+   "clean": "083_clean.ogg",
+   "muffled": "083_muffled.ogg",
+   "bank": "MUSIC\\WC_WESTCOASTVOODOO",
+   "dlc": false
+  },
+  {
+   "i": 84,
+   "id": "music_westcoastrap_youngmaylay_youaintuh",
+   "title": "YOU AIN'T UH",
+   "artist": "YOUNG MAYLAY",
+   "genres": [
+    7
+   ],
+   "secs": 227.272,
+   "clean": "084_clean.ogg",
+   "muffled": "084_muffled.ogg",
+   "bank": "MUSIC\\YOUNGMAYLAY_YOUAINTUH",
+   "dlc": false
+  },
+  {
+   "i": 85,
+   "id": "music_eclectic_antiform_boomboxscrewfaceremix",
+   "title": "BOOMBOX (SCREWFACE REMIX)",
+   "artist": "ANTIFORM",
+   "genres": [
+    1
+   ],
+   "secs": 247.596,
+   "clean": "085_clean.ogg",
+   "muffled": "085_muffled.ogg",
+   "bank": "MUSIC\\ANTIFORM_BOOMBOXSCREWFACEREMIX",
+   "dlc": false
+  },
+  {
+   "i": 86,
+   "id": "music_eclectic_dannybyrd_redmist",
+   "title": "RED MIST",
+   "artist": "DANNY BYRD",
+   "genres": [
+    1
+   ],
+   "secs": 235.337,
+   "clean": "086_clean.ogg",
+   "muffled": "086_muffled.ogg",
+   "bank": "MUSIC\\DANNYBYRD_REDMIST",
+   "dlc": false
+  },
+  {
+   "i": 87,
+   "id": "music_eclectic_deadmau5_theoshawaconnection",
+   "title": "THE OSHAWA CONNECTION",
+   "artist": "DEADMAU5",
+   "genres": [
+    1
+   ],
+   "secs": 190.362,
+   "clean": "087_clean.ogg",
+   "muffled": "087_muffled.ogg",
+   "bank": "MUSIC\\DEADMAU5_THEOSHAWACONNECTION",
+   "dlc": false
+  },
+  {
+   "i": 88,
+   "id": "music_eclectic_hyper_replica",
+   "title": "REPLICA",
+   "artist": "HYPER",
+   "genres": [
+    1
+   ],
+   "secs": 210.948,
+   "clean": "088_clean.ogg",
+   "muffled": "088_muffled.ogg",
+   "bank": "MUSIC\\HYPER_REPLICA",
+   "dlc": false
+  },
+  {
+   "i": 89,
+   "id": "music_eclectic_markuskienzl_dundylion",
+   "title": "DUNDY LION",
+   "artist": "MARKUS KIENZL",
+   "genres": [
+    1
+   ],
+   "secs": 200.64,
+   "clean": "089_clean.ogg",
+   "muffled": "089_muffled.ogg",
+   "bank": "MUSIC\\MARKUSKIENZL_DUNDYLION",
+   "dlc": false
+  },
+  {
+   "i": 90,
+   "id": "music_eclectic_plumpdjs_snakeeyes",
+   "title": "SNAKE EYES",
+   "artist": "PLUMP DJS",
+   "genres": [
+    1
+   ],
+   "secs": 179.53,
+   "clean": "090_clean.ogg",
+   "muffled": "090_muffled.ogg",
+   "bank": "MUSIC\\PLUMPDJS_SNAKEEYES",
+   "dlc": false
+  },
+  {
+   "i": 91,
+   "id": "music_eclectic_sensiallstarsvsctrlz_bigriddim",
+   "title": "BIG RIDDIM",
+   "artist": "SENSI ALLSTARS V CTRL-Z",
+   "genres": [
+    1
+   ],
+   "secs": 233.0,
+   "clean": "091_clean.ogg",
+   "muffled": "091_muffled.ogg",
+   "bank": "MUSIC\\SENSIALLSTARSVSCTRLZ_BIGRIDDIM",
+   "dlc": false
+  },
+  {
+   "i": 92,
+   "id": "music_eclectic_shodanandoffkey_boogiedown",
+   "title": "BOOGIE DOWN",
+   "artist": "SHODAN & OFFKEY",
+   "genres": [
+    1
+   ],
+   "secs": 198.043,
+   "clean": "092_clean.ogg",
+   "muffled": "092_muffled.ogg",
+   "bank": "MUSIC\\SHODANANDOFFKEY_BOOGIEDOWN",
+   "dlc": false
+  },
+  {
+   "i": 93,
+   "id": "music_eclectic_slimblue_flickit",
+   "title": "FLICK IT",
+   "artist": "SLIM BLUE FEAT. KEN MAC VS POLKADOT",
+   "genres": [
+    1
+   ],
+   "secs": 242.149,
+   "clean": "093_clean.ogg",
+   "muffled": "093_muffled.ogg",
+   "bank": "MUSIC\\SLIMBLUE_FLICKIT",
+   "dlc": false
+  },
+  {
+   "i": 94,
+   "id": "music_eclectic_theequalizers_wideawake",
+   "title": "WIDE AWAKE",
+   "artist": "THE EQUALIZERS",
+   "genres": [
+    1
+   ],
+   "secs": 208.564,
+   "clean": "094_clean.ogg",
+   "muffled": "094_muffled.ogg",
+   "bank": "MUSIC\\THEEQUALIZERS_WIDEAWAKE",
+   "dlc": false
+  },
+  {
+   "i": 95,
+   "id": "music_eclectic_theqemists_stompbox",
+   "title": "STOMPBOX",
+   "artist": "THE QEMISTS",
+   "genres": [
+    1
+   ],
+   "secs": 212.548,
+   "clean": "095_clean.ogg",
+   "muffled": "095_muffled.ogg",
+   "bank": "MUSIC\\THEQEMISTS_STOMPBOX",
+   "dlc": false
+  },
+  {
+   "i": 96,
+   "id": "music_eclectic_tricky_baligaga",
+   "title": "BALIGAGA",
+   "artist": "TRICKY",
+   "genres": [
+    1
+   ],
+   "secs": 209.424,
+   "clean": "096_clean.ogg",
+   "muffled": "096_muffled.ogg",
+   "bank": "MUSIC\\TRICKY_BALIGAGA",
+   "dlc": false
+  },
+  {
+   "i": 97,
+   "id": "sc_music_hardrock_killmemorycrash_hitrun",
+   "title": "HIT & RUN",
+   "artist": "KILL MEMORY CRASH",
+   "genres": [
+    3
+   ],
+   "secs": 314.09,
+   "clean": "097_clean.ogg",
+   "muffled": "097_muffled.ogg",
+   "bank": "MUSIC\\SC_KILLMEMORYCRASH_HITRUN",
+   "dlc": true
+  },
+  {
+   "i": 98,
+   "id": "sc_music_hardrock_killmemorycrash_shots",
+   "title": "SHOTS",
+   "artist": "KILL MEMORY CRASH",
+   "genres": [
+    3
+   ],
+   "secs": 296.518,
+   "clean": "098_clean.ogg",
+   "muffled": "098_muffled.ogg",
+   "bank": "MUSIC\\SC_KILLMEMORYCRASH_SHOTS",
+   "dlc": true
+  },
+  {
+   "i": 99,
+   "id": "sc_music_rock_blacknitecrash_fallingdown",
+   "title": "FALLING DOWN",
+   "artist": "BLACK NITE CRASH",
+   "genres": [
+    5
+   ],
+   "secs": 174.511,
+   "clean": "099_clean.ogg",
+   "muffled": "099_muffled.ogg",
+   "bank": "MUSIC\\SC_BLACKNITECRASH_FALLINGDOWN",
+   "dlc": true
+  },
+  {
+   "i": 100,
+   "id": "sc_music_rock_scottweiland_hyperfuzzfunnycar",
+   "title": "HYPER FUZZ FUNNY CAR",
+   "artist": "SCOTT WEILAND",
+   "genres": [
+    5
+   ],
+   "secs": 206.944,
+   "clean": "100_clean.ogg",
+   "muffled": "100_muffled.ogg",
+   "bank": "MUSIC\\SC_SCOTTWEILAND_HYPERFUZZFUNNYCAR",
+   "dlc": true
+  },
+  {
+   "i": 101,
+   "id": "sc_music_hiphop_hollywoodholt_hollywood",
+   "title": "HOLLYWOOD",
+   "artist": "HOLLYWOOD HOLT",
+   "genres": [
+    4
+   ],
+   "secs": 155.948,
+   "clean": "101_clean.ogg",
+   "muffled": "101_muffled.ogg",
+   "bank": "MUSIC\\SC_HOLLYWOODHOLT_HOLLYWOOD",
+   "dlc": true
+  },
+  {
+   "i": 102,
+   "id": "sc_music_hiphop_hollywoodholt_swerveandlean",
+   "title": "SWERVE & LEAN",
+   "artist": "HOLLYWOOD HOLT",
+   "genres": [
+    4
+   ],
+   "secs": 252.308,
+   "clean": "102_clean.ogg",
+   "muffled": "102_muffled.ogg",
+   "bank": "MUSIC\\SC_HOLLYWOODHOLT_SWERVEANDLEAN",
+   "dlc": true
+  },
+  {
+   "i": 103,
+   "id": "sc_music_hiphop_kidcudi_switchinglanes",
+   "title": "SWITCHING LANES",
+   "artist": "KID CUDI",
+   "genres": [
+    4
+   ],
+   "secs": 216.241,
+   "clean": "103_clean.ogg",
+   "muffled": "103_muffled.ogg",
+   "bank": "MUSIC\\SC_KIDCUDI_SWITCHINGLANES",
+   "dlc": true
+  },
+  {
+   "i": 104,
+   "id": "sc_music_hiphop_themaeshiyeabigkidstatic_partysteady",
+   "title": "PARTY STATIC",
+   "artist": "THE MAE SHI FEAT. YEA BIG & KID STATIC",
+   "genres": [
+    4
+   ],
+   "secs": 143.824,
+   "clean": "104_clean.ogg",
+   "muffled": "104_muffled.ogg",
+   "bank": "MUSIC\\SC_THEMAESHIYEABIGKIDSTATIC_PARTYSTEADY",
+   "dlc": true
+  },
+  {
+   "i": 105,
+   "id": "sc_music_westcoastrap_statikselektah_rollindownthefreeway",
+   "title": "ROLLIN’ DOWN THE FREEWAY",
+   "artist": "STATIK SELEKTAH FEAT. GLASSES MALONE & KALI",
+   "genres": [
+    7
+   ],
+   "secs": 183.861,
+   "clean": "105_clean.ogg",
+   "muffled": "105_muffled.ogg",
+   "bank": "MUSIC\\SC_STATIKSELEKTAH_ROLLINDOWNTHEFREEWAY",
+   "dlc": true
+  }
+ ]
+}
