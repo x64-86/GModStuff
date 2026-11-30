@@ -1,0 +1,2799 @@
+{
+ "v": 2,
+ "headroom_db": 10,
+ "mixer": {
+  "ambience_db": 2.0,
+  "in_s": 3.5,
+  "out_s": 0.75
+ },
+ "bed": {
+  "vol": 9.0,
+  "volVar": 0,
+  "pitch": 0,
+  "pitchVar": 0,
+  "t": "file",
+  "file": "bed.ogg",
+  "secs": 42.382,
+  "stereo": true,
+  "db": -25.5,
+  "startPct": [
+   0,
+   90
+  ]
+ },
+ "oneshots": [
+  {
+   "flags": 3,
+   "sound": "GARAGE_AMBIENCE_ONESHOTS_A_MASTER",
+   "vol": 0.0,
+   "angle": -1,
+   "spread": 0,
+   "min": 3.0,
+   "max": 15.0,
+   "root": "GARAGE_AMBIENCE_ONESHOTS_A_MASTER",
+   "category_db": -26.0
+  },
+  {
+   "flags": 3,
+   "sound": "GARAGE_AMBIENCE_ONESHOTS_B_MASTER",
+   "vol": 0.0,
+   "angle": -1,
+   "spread": 0,
+   "min": 3.0,
+   "max": 15.0,
+   "root": "GARAGE_AMBIENCE_ONESHOTS_B_MASTER",
+   "category_db": -26.0
+  },
+  {
+   "flags": 3,
+   "sound": "GARAGE_AMBIENCE_ONESHOTS_C_MASTER",
+   "vol": 0.0,
+   "angle": -1,
+   "spread": 0,
+   "min": 3.0,
+   "max": 15.0,
+   "root": "GARAGE_AMBIENCE_ONESHOTS_C_MASTER",
+   "category_db": -26.0
+  },
+  {
+   "flags": 3,
+   "sound": "GARAGE_AMBIENCE_ONESHOTS_D_MASTER",
+   "vol": 0.0,
+   "angle": -1,
+   "spread": 0,
+   "min": 3.0,
+   "max": 15.0,
+   "root": "GARAGE_AMBIENCE_ONESHOTS_D_MASTER",
+   "category_db": -26.0
+  },
+  {
+   "flags": 3,
+   "sound": "GARAGE_AMBIENCE_AIR_WRENCH_ONESHOTS_MASTER",
+   "vol": 0.0,
+   "angle": -1,
+   "spread": 0,
+   "min": 2.0,
+   "max": 20.0,
+   "root": "GARAGE_AMBIENCE_AIR_WRENCH_ONESHOTS_MASTER",
+   "category_db": -26.0
+  },
+  {
+   "flags": 3,
+   "sound": "GARAGE_AMBIENCE_AIR_WRENCH_ONESHOTS_MASTER",
+   "vol": 0.0,
+   "angle": -1,
+   "spread": 0,
+   "min": 2.0,
+   "max": 20.0,
+   "root": "GARAGE_AMBIENCE_AIR_WRENCH_ONESHOTS_MASTER",
+   "category_db": -26.0
+  }
+ ],
+ "nodes": {
+  "GARAGE_AMBIENCE_ONESHOTS_A_MASTER": {
+   "vol": 1.5,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "rand",
+   "hist": 0,
+   "kids": [
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_01.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_02.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_03.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_04.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_05.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_06.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_07.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_08.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_09.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_10.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_19.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_18.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_17.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_12.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_11.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_13.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_14.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_15.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_16.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_20.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_21.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_22.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_23.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_24.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_25.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_26.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_27.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_28.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_29.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_30.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_31.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_32.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_33.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_34.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_35.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_36.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_37.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_38.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_39.L",
+     1.0
+    ]
+   ]
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_01.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "fe48a420.ogg",
+   "secs": 13.655
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_02.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "6475826c.ogg",
+   "secs": 17.473
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_03.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "28af4836.ogg",
+   "secs": 22.028
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_04.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "cc7bdc21.ogg",
+   "secs": 14.338
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_05.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "23d9aa31.ogg",
+   "secs": 16.332
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_06.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "2963f2ae.ogg",
+   "secs": 15.182
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_07.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "fb03c48f.ogg",
+   "secs": 16.052
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_08.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "1a5eebf9.ogg",
+   "secs": 15.742
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_09.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "a96e3878.ogg",
+   "secs": 12.752
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_10.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "ba04e756.ogg",
+   "secs": 12.401
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_19.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "6fd800f6.ogg",
+   "secs": 8.378
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_18.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "f5088c98.ogg",
+   "secs": 10.74
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_17.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "495ea19c.ogg",
+   "secs": 8.13
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_12.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "14524095.ogg",
+   "secs": 14.128
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_11.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "48cdb710.ogg",
+   "secs": 13.537
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_13.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "eb524ff0.ogg",
+   "secs": 15.256
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_14.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "a4968096.ogg",
+   "secs": 13.829
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_15.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "79182254.ogg",
+   "secs": 8.204
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_16.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "41c0e132.ogg",
+   "secs": 9.77
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_20.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "42dbc234.ogg",
+   "secs": 8.676
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_21.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "f81a71bc.ogg",
+   "secs": 12.356
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_22.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "259bb993.ogg",
+   "secs": 11.361
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_23.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "e7c85d2d.ogg",
+   "secs": 12.107
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_24.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "bcc5277d.ogg",
+   "secs": 10.466
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_25.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "6872e76f.ogg",
+   "secs": 13.002
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_26.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "b2c23171.ogg",
+   "secs": 14.693
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_27.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "e08a1dd2.ogg",
+   "secs": 18.77
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_28.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "43d51f1d.ogg",
+   "secs": 9.436
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_29.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "9c15ff10.ogg",
+   "secs": 12.728
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_30.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "856558a0.ogg",
+   "secs": 12.567
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_31.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "1931ea0a.ogg",
+   "secs": 14.595
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_32.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "c23c6ca7.ogg",
+   "secs": 12.905
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_33.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "80f55899.ogg",
+   "secs": 13.571
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_34.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "79193258.ogg",
+   "secs": 22.021
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_35.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "de9a25c3.ogg",
+   "secs": 18.897
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_36.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "a88d6b09.ogg",
+   "secs": 17.207
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_37.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "92c1dbce.ogg",
+   "secs": 13.929
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_38.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "6e302816.ogg",
+   "secs": 12.188
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_39.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "b9583b00.ogg",
+   "secs": 13.315
+  },
+  "GARAGE_AMBIENCE_ONESHOTS_B_MASTER": {
+   "vol": 1.5,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "rand",
+   "hist": 0,
+   "kids": [
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_40.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_41.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_42.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_43.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_44.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_45.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_46.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_47.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_48.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_49.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_50.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_51.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_52.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_53.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_54.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_55.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_56.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_57.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_58.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_59.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_60.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_61.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_62.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_63.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_64.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_65.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_66.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_67.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_68.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_69.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_70.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_71.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_72.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_73.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_74.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_75.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_76.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_77.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_78.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_79.L",
+     1.0
+    ]
+   ]
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_40.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "c6508914.ogg",
+   "secs": 11.932
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_41.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "4ba222aa.ogg",
+   "secs": 14.595
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_42.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "f187b94c.ogg",
+   "secs": 10.707
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_43.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "da2d3cca.ogg",
+   "secs": 18.743
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_44.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "171fc267.ogg",
+   "secs": 13.315
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_45.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "828ea5e8.ogg",
+   "secs": 10.242
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_46.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "538af01a.ogg",
+   "secs": 5.787
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_47.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "e239f023.ogg",
+   "secs": 7.17
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_48.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "ef18eebc.ogg",
+   "secs": 11.318
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_49.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "f0e3c19b.ogg",
+   "secs": 13.008
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_50.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "8c889679.ogg",
+   "secs": 13.315
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_51.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "0644d33d.ogg",
+   "secs": 9.218
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_52.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "34660c20.ogg",
+   "secs": 9.986
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_53.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "c07be507.ogg",
+   "secs": 11.779
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_54.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "af37c9e8.ogg",
+   "secs": 10.857
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_55.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "019af1c7.ogg",
+   "secs": 7.579
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_56.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "8f411b02.ogg",
+   "secs": 9.423
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_57.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "c587aa3d.ogg",
+   "secs": 13.059
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_58.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "95619319.ogg",
+   "secs": 8.808
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_59.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "db16cf4b.ogg",
+   "secs": 8.091
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_60.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "455b7edd.ogg",
+   "secs": 8.45
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_61.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "b8127cea.ogg",
+   "secs": 8.603
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_62.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "9dca144b.ogg",
+   "secs": 5.889
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_63.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "d53b0d15.ogg",
+   "secs": 7.63
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_64.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "9ecf496f.ogg",
+   "secs": 6.248
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_65.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "c177fdb7.ogg",
+   "secs": 7.272
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_66.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "5f0e8cba.ogg",
+   "secs": 4.763
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_67.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "adfb7824.ogg",
+   "secs": 10.242
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_68.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "a1a51f65.ogg",
+   "secs": 6.043
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_69.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "81638d41.ogg",
+   "secs": 8.86
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_70.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "1c24a7e7.ogg",
+   "secs": 5.07
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_71.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "94a0ade5.ogg",
+   "secs": 6.914
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_72.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "c26b57e0.ogg",
+   "secs": 9.218
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_73.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "22c2bfdb.ogg",
+   "secs": 14.288
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_74.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "7ca18776.ogg",
+   "secs": 13.52
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_75.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "bab208bb.ogg",
+   "secs": 10.396
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_76.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "75a0c583.ogg",
+   "secs": 15.619
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_77.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "38255df2.ogg",
+   "secs": 15.466
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_78.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "2b18cb43.ogg",
+   "secs": 18.18
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_79.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "479996ff.ogg",
+   "secs": 12.393
+  },
+  "GARAGE_AMBIENCE_ONESHOTS_C_MASTER": {
+   "vol": 1.5,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "rand",
+   "hist": 0,
+   "kids": [
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_80.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_81.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_82.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_83.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_84.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_85.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_86.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_87.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_88.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_89.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_90.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_91.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_92.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_93.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_94.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_95.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_96.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_97.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_98.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_99.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_119.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_118.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_117.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_116.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_115.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_114.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_113.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_112.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_111.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_110.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_109.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_108.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_107.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_106.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_105.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_104.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_103.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_102.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_101.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_100.L",
+     1.0
+    ]
+   ]
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_80.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "dfe60c1f.ogg",
+   "secs": 15.236
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_81.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "27ff6f4f.ogg",
+   "secs": 16.896
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_82.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "b9649d23.ogg",
+   "secs": 9.337
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_83.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "07ff4d82.ogg",
+   "secs": 10.876
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_84.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "cbd7da59.ogg",
+   "secs": 8.97
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_85.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "7ea8f4cb.ogg",
+   "secs": 11.24
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_86.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "d821c267.ogg",
+   "secs": 12.753
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_87.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "2a56af46.ogg",
+   "secs": 14.016
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_88.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "d24c0975.ogg",
+   "secs": 10.463
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_89.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "75f87997.ogg",
+   "secs": 15.562
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_90.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "7e6f53b0.ogg",
+   "secs": 11.437
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_91.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "fefc20f5.ogg",
+   "secs": 14.396
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_92.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "17c89d51.ogg",
+   "secs": 15.898
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_93.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "47bac8a5.ogg",
+   "secs": 11.138
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_94.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "827cd516.ogg",
+   "secs": 10.924
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_95.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "13cc0e41.ogg",
+   "secs": 12.412
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_96.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "00e9352d.ogg",
+   "secs": 11.202
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_97.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "d8aa704f.ogg",
+   "secs": 9.994
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_98.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "6593a0c5.ogg",
+   "secs": 12.837
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_99.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "8d48987d.ogg",
+   "secs": 10.404
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_119.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "d4076676.ogg",
+   "secs": 5.544
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_118.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "c8bfe28e.ogg",
+   "secs": 4.443
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_117.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "f034057d.ogg",
+   "secs": 14.197
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_116.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "f10ab7b5.ogg",
+   "secs": 4.403
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_115.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "28a09b02.ogg",
+   "secs": 10.618
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_114.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "0cb5e4fd.ogg",
+   "secs": 8.45
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_113.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "0bef35a6.ogg",
+   "secs": 7.524
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_112.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "a0cf4805.ogg",
+   "secs": 13.198
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_111.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "6a7f6de6.ogg",
+   "secs": 7.168
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_110.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "16762965.ogg",
+   "secs": 8.498
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_109.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "e64f9ca8.ogg",
+   "secs": 6.776
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_108.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "49e60930.ogg",
+   "secs": 7.456
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_107.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "dcd8426b.ogg",
+   "secs": 10.401
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_106.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "9b4e731b.ogg",
+   "secs": 16.918
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_105.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "ceccf41c.ogg",
+   "secs": 12.141
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_104.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "b28d3631.ogg",
+   "secs": 11.849
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_103.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "835448dd.ogg",
+   "secs": 16.844
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_102.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "8711f9a2.ogg",
+   "secs": 13.197
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_101.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "53fb8c4e.ogg",
+   "secs": 12.173
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_100.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "cf50074e.ogg",
+   "secs": 11.542
+  },
+  "GARAGE_AMBIENCE_ONESHOTS_D_MASTER": {
+   "vol": 1.5,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "rand",
+   "hist": 0,
+   "kids": [
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_120.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_121.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_122.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_123.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_124.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_125.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_126.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_127.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_128.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_129.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_130.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_131.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_132.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_133.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_134.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_135.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_136.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_137.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_138.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_139.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_140.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_141.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_142.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_143.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_144.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_145.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_146.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_147.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_148.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_149.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_150.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_151.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_152.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_153.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_154.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_155.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_156.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_157.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_158.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_159.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_160.L",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_161.L",
+     1.0
+    ]
+   ]
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_120.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "ad51d2e8.ogg",
+   "secs": 5.147
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_121.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "32870df6.ogg",
+   "secs": 6.312
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_122.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "0bd7cf0d.ogg",
+   "secs": 2.842
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_123.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "479383ce.ogg",
+   "secs": 2.893
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_124.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "5ecaacf9.ogg",
+   "secs": 4.852
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_125.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "8ce4de69.ogg",
+   "secs": 3.047
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_126.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "137a3ad7.ogg",
+   "secs": 4.199
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_127.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "61bbabe6.ogg",
+   "secs": 2.855
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_128.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "4599e438.ogg",
+   "secs": 2.714
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_129.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "51ff2564.ogg",
+   "secs": 3.201
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_130.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "9570122b.ogg",
+   "secs": 3.713
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_131.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "965782c7.ogg",
+   "secs": 2.842
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_132.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "01eae6c7.ogg",
+   "secs": 3.431
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_133.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "6f6d416f.ogg",
+   "secs": 17.075
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_134.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "6eef216d.ogg",
+   "secs": 12.278
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_135.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "5f32e376.ogg",
+   "secs": 23.885
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_136.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "fa355b49.ogg",
+   "secs": 27.89
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_137.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "157ef4a5.ogg",
+   "secs": 23.046
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_138.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "f7993517.ogg",
+   "secs": 17.554
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_139.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "23dc9422.ogg",
+   "secs": 6.427
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_140.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "1cf78162.ogg",
+   "secs": 12.498
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_141.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "58a63df6.ogg",
+   "secs": 4.769
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_142.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "99d68b9b.ogg",
+   "secs": 10.267
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_143.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "270760a4.ogg",
+   "secs": 7.891
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_144.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "a6e35598.ogg",
+   "secs": 36.002
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_145.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "b20d6d43.ogg",
+   "secs": 3.374
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_146.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "4d666f34.ogg",
+   "secs": 4.431
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_147.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "c3f0145b.ogg",
+   "secs": 20.09
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_148.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "791cdb7a.ogg",
+   "secs": 28.449
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_149.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "342ff1cf.ogg",
+   "secs": 15.408
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_150.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "22cd44f2.ogg",
+   "secs": 14.904
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_151.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "cf973b1b.ogg",
+   "secs": 20.241
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_152.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "e6c5f6b5.ogg",
+   "secs": 17.724
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_153.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "e2b27f78.ogg",
+   "secs": 29.406
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_154.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "46a2a92b.ogg",
+   "secs": 5.237
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_155.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "cc9f294f.ogg",
+   "secs": 10.423
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_156.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "de8064ce.ogg",
+   "secs": 10.347
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_157.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "6b41dcac.ogg",
+   "secs": 3.122
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_158.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "b67cac34.ogg",
+   "secs": 4.305
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_159.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "6de5c045.ogg",
+   "secs": 8.283
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_160.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "3be23cad.ogg",
+   "secs": 3.525
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_161.L": {
+   "vol": 0.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "ead3a5be.ogg",
+   "secs": 2.879
+  },
+  "GARAGE_AMBIENCE_AIR_WRENCH_ONESHOTS_MASTER": {
+   "vol": 9.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 100,
+   "t": "rand",
+   "hist": 20,
+   "kids": [
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_01",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_02",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_03",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_04",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_05",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_06",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_07",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_08",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_09",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_10",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_11",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_12",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_13",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_14",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_15",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_16",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_17",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_18",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_19",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_20",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_21",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_22",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_23",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_24",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_25",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_26",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_27",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_28",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_29",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_30",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_31",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_32",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_33",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_34",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_35",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_36",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_37",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_38",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_39",
+     1.0
+    ],
+    [
+     "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_40",
+     1.0
+    ]
+   ]
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_01": {
+   "vol": -6.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "6f0737fd.ogg",
+   "secs": 3.013
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_02": {
+   "vol": -6.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "0ea3f73c.ogg",
+   "secs": 3.528
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_03": {
+   "vol": -6.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "00e6dbc2.ogg",
+   "secs": 2.693
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_04": {
+   "vol": -6.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "d3158020.ogg",
+   "secs": 4.222
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_05": {
+   "vol": -6.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "45abe543.ogg",
+   "secs": 2.215
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_06": {
+   "vol": -6.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "c5ca658a.ogg",
+   "secs": 3.81
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_07": {
+   "vol": -6.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "b71f4834.ogg",
+   "secs": 3.314
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_08": {
+   "vol": -6.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "aa4dae91.ogg",
+   "secs": 3.321
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_09": {
+   "vol": -6.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "9b9d9131.ogg",
+   "secs": 2.971
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_10": {
+   "vol": -6.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "aac42c0e.ogg",
+   "secs": 1.556
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_11": {
+   "vol": -6.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "b90ac89b.ogg",
+   "secs": 4.244
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_12": {
+   "vol": -6.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "4ff9f67b.ogg",
+   "secs": 2.233
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_13": {
+   "vol": -6.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "dda491ce.ogg",
+   "secs": 2.944
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_14": {
+   "vol": -6.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "f485bf90.ogg",
+   "secs": 2.313
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_15": {
+   "vol": -6.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "02485b15.ogg",
+   "secs": 3.318
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_16": {
+   "vol": -6.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "35f8c299.ogg",
+   "secs": 4.107
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_17": {
+   "vol": -6.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "27ba261c.ogg",
+   "secs": 1.924
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_18": {
+   "vol": -6.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "daa68bf2.ogg",
+   "secs": 1.788
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_19": {
+   "vol": -6.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "4c4fef47.ogg",
+   "secs": 0.72
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_20": {
+   "vol": -6.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "3bf9cfaf.ogg",
+   "secs": 0.975
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_21": {
+   "vol": -6.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "2a362c28.ogg",
+   "secs": 2.0
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_22": {
+   "vol": -6.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "6f81b6c2.ogg",
+   "secs": 1.228
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_23": {
+   "vol": -6.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "59c58b4a.ogg",
+   "secs": 3.186
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_24": {
+   "vol": -6.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "92af7d1d.ogg",
+   "secs": 1.566
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_25": {
+   "vol": -6.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "7cea5193.ogg",
+   "secs": 1.688
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_26": {
+   "vol": -6.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "a62d2414.ogg",
+   "secs": 1.882
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_27": {
+   "vol": -6.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "1067f888.ogg",
+   "secs": 2.355
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_28": {
+   "vol": -6.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "ca3cec33.ogg",
+   "secs": 2.831
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_29": {
+   "vol": -6.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "b7c9c74d.ogg",
+   "secs": 2.089
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_30": {
+   "vol": -6.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "249cb7bd.ogg",
+   "secs": 2.653
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_31": {
+   "vol": -6.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "32d25428.ogg",
+   "secs": 2.424
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_32": {
+   "vol": -6.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "e9084091.ogg",
+   "secs": 2.166
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_33": {
+   "vol": -6.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "ff766d6d.ogg",
+   "secs": 2.408
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_34": {
+   "vol": -6.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "d5b599ec.ogg",
+   "secs": 3.531
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_35": {
+   "vol": -6.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "dbf8a672.ogg",
+   "secs": 1.714
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_36": {
+   "vol": -6.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "3e26eac1.ogg",
+   "secs": 1.224
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_37": {
+   "vol": -6.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "3385d57f.ogg",
+   "secs": 3.005
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_38": {
+   "vol": -6.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "2255b31f.ogg",
+   "secs": 4.21
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_39": {
+   "vol": -6.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "10ff1072.ogg",
+   "secs": 3.403
+  },
+  "AMBIENCE_ONESHOTS_GARAGE_ONESHOTS_GARAGE_ONESHOTS_AIRWRENCH_40": {
+   "vol": -6.0,
+   "volVar": 0,
+   "pitch": 0,
+   "pitchVar": 0,
+   "t": "file",
+   "file": "6805bf9e.ogg",
+   "secs": 1.894
+  }
+ },
+ "not_rendered": [
+  {
+   "flags": 3,
+   "sound": "0_GARAGE_SHOTS_OUTDOORS_MASTER",
+   "vol": 0.0,
+   "angle": -1,
+   "spread": 0,
+   "min": 4.0,
+   "max": 12.0,
+   "why": "list 2: 6000 m off with rolloff scale 5 -> DEFAULT_ROLLOFF -100 dB (silent in the game)"
+  },
+  {
+   "flags": 3,
+   "sound": "0_GARAGE_SHOTS_PHONES_MASTER",
+   "vol": 0.0,
+   "angle": -1,
+   "spread": 0,
+   "min": 15.0,
+   "max": 100.0,
+   "why": "list 2: 6000 m off with rolloff scale 5 -> DEFAULT_ROLLOFF -100 dB (silent in the game)"
+  },
+  {
+   "flags": 3,
+   "sound": "0_GARAGE_SHOTS_TONES_MASTER",
+   "vol": 0.0,
+   "angle": -1,
+   "spread": 0,
+   "min": 4.0,
+   "max": 12.0,
+   "why": "list 2: 6000 m off with rolloff scale 5 -> DEFAULT_ROLLOFF -100 dB (silent in the game)"
+  },
+  {
+   "flags": 3,
+   "sound": "0_GARAGE_SHOTS_TOOLS_MASTER",
+   "vol": 0.0,
+   "angle": -1,
+   "spread": 0,
+   "min": 3.0,
+   "max": 8.0,
+   "why": "list 2: 6000 m off with rolloff scale 5 -> DEFAULT_ROLLOFF -100 dB (silent in the game)"
+  }
+ ]
+}
