@@ -1,0 +1,884 @@
+{
+ "v": 1,
+ "headroom_db": 10,
+ "level_db": -3.5,
+ "lpf": 10000,
+ "hpf": 35,
+ "history": 64,
+ "header_db": 6.0,
+ "songs": [
+  {
+   "id": "music_eclectic_dannybyrd_redmist",
+   "title": "RED MIST",
+   "artist": "DANNY BYRD",
+   "secs": 235.337,
+   "file": "086_garage.ogg",
+   "sound": "SND_ECLECTIC_GARAGE_DANNYBYRD_REDMIST",
+   "weight": 1.0
+  },
+  {
+   "id": "music_eclectic_deadmau5_theoshawaconnection",
+   "title": "THE OSHAWA CONNECTION",
+   "artist": "DEADMAU5",
+   "secs": 190.362,
+   "file": "087_garage.ogg",
+   "sound": "SND_ECLECTIC_GARAGE_DEADMAU5_THEOSHAWACONNECTION",
+   "weight": 1.0
+  },
+  {
+   "id": "music_eclectic_hyper_replica",
+   "title": "REPLICA",
+   "artist": "HYPER",
+   "secs": 210.948,
+   "file": "088_garage.ogg",
+   "sound": "SND_ECLECTIC_GARAGE_HYPER_REPLICA",
+   "weight": 1.0
+  },
+  {
+   "id": "music_eclectic_markuskienzl_dundylion",
+   "title": "DUNDY LION",
+   "artist": "MARKUS KIENZL",
+   "secs": 200.64,
+   "file": "089_garage.ogg",
+   "sound": "SND_ECLECTIC_GARAGE_MARKUSKIENZL_DUNDYLION",
+   "weight": 1.0
+  },
+  {
+   "id": "music_eclectic_plumpdjs_snakeeyes",
+   "title": "SNAKE EYES",
+   "artist": "PLUMP DJS",
+   "secs": 179.53,
+   "file": "090_garage.ogg",
+   "sound": "SND_ECLECTIC_GARAGE_PLUMPDJS_SNAKEEYES",
+   "weight": 1.0
+  },
+  {
+   "id": "music_eclectic_sensiallstarsvsctrlz_bigriddim",
+   "title": "BIG RIDDIM",
+   "artist": "SENSI ALLSTARS V CTRL-Z",
+   "secs": 233.0,
+   "file": "091_garage.ogg",
+   "sound": "SND_ECLECTIC_GARAGE_SENSIALLSTARSVSCTRLZ_BIGRIDDIM",
+   "weight": 1.0
+  },
+  {
+   "id": "music_eclectic_shodanandoffkey_boogiedown",
+   "title": "BOOGIE DOWN",
+   "artist": "SHODAN & OFFKEY",
+   "secs": 198.043,
+   "file": "092_garage.ogg",
+   "sound": "SND_ECLECTIC_GARAGE_SHODANANDOFFKEY_BOOGIEDOWN",
+   "weight": 1.0
+  },
+  {
+   "id": "music_eclectic_slimblue_flickit",
+   "title": "FLICK IT",
+   "artist": "SLIM BLUE FEAT. KEN MAC VS POLKADOT",
+   "secs": 242.149,
+   "file": "093_garage.ogg",
+   "sound": "SND_ECLECTIC_GARAGE_SLIMBLUE_FLICKIT",
+   "weight": 1.0
+  },
+  {
+   "id": "music_eclectic_theequalizers_wideawake",
+   "title": "WIDE AWAKE",
+   "artist": "THE EQUALIZERS",
+   "secs": 208.564,
+   "file": "094_garage.ogg",
+   "sound": "SND_ECLECTIC_GARAGE_THEEQUALIZERS_WIDEAWAKE",
+   "weight": 1.0
+  },
+  {
+   "id": "music_eclectic_theqemists_stompbox",
+   "title": "STOMPBOX",
+   "artist": "THE QEMISTS",
+   "secs": 212.548,
+   "file": "095_garage.ogg",
+   "sound": "SND_ECLECTIC_GARAGE_THEQEMISTS_STOMPBOX",
+   "weight": 1.0
+  },
+  {
+   "id": "music_eclectic_tricky_baligaga",
+   "title": "BALIGAGA",
+   "artist": "TRICKY",
+   "secs": 209.424,
+   "file": "096_garage.ogg",
+   "sound": "SND_ECLECTIC_GARAGE_TRICKY_BALIGAGA",
+   "weight": 1.0
+  },
+  {
+   "id": "music_electronic_thechemicalbrothers_midnightmadness",
+   "title": "MIDNIGHT MADNESS",
+   "artist": "THE CHEMICAL BROTHERS",
+   "secs": 190.499,
+   "file": "040_garage.ogg",
+   "sound": "SND_ELECTRONIC_GARAGE_CHEMICALBROTHERS_MIDNIGHTMADNESS",
+   "weight": 1.0
+  },
+  {
+   "id": "music_electronic_digitalism_idealistic",
+   "title": "IDEALISTIC",
+   "artist": "DIGITALISM",
+   "secs": 224.893,
+   "file": "029_garage.ogg",
+   "sound": "SND_ELECTRONIC_GARAGE_DIGITALISM_IDEALISTIC",
+   "weight": 1.0
+  },
+  {
+   "id": "music_electronic_diploftryerye_wassup",
+   "title": "WASSUP (CROOKERS REMIX)",
+   "artist": "DIPLO FEAT. RYE RYE",
+   "secs": 178.625,
+   "file": "030_garage.ogg",
+   "sound": "SND_ELECTRONIC_GARAGE_DIPLOFTRYERYE_WASSUP",
+   "weight": 1.0
+  },
+  {
+   "id": "music_electronic_evilnine_setitoff",
+   "title": "SET IT OFF",
+   "artist": "EVIL NINE FEAT. BEANS",
+   "secs": 229.102,
+   "file": "031_garage.ogg",
+   "sound": "SND_ELECTRONIC_GARAGE_EVILNINE_SETITOFF",
+   "weight": 1.0
+  },
+  {
+   "id": "music_electronic_holyfuck_royalgregory",
+   "title": "ROYAL GREGORY",
+   "artist": "HOLY F---",
+   "secs": 219.847,
+   "file": "032_garage.ogg",
+   "sound": "SND_ELECTRONIC_GARAGE_HOLYFUCK_ROYALGREGORY",
+   "weight": 1.0
+  },
+  {
+   "id": "music_electronic_wolfganggartner_squares",
+   "title": "SQUARES",
+   "artist": "WOLFGANG GARTNER",
+   "secs": 169.0,
+   "file": "044_garage.ogg",
+   "sound": "SND_ELECTRONIC_GARAGE_JOEYYOUNGMAN_SQUARES",
+   "weight": 1.0
+  },
+  {
+   "id": "music_electronic_kidcudi_daynnite",
+   "title": "DAY 'N' NITE (CROOKERS REMIX)",
+   "artist": "KID CUDI",
+   "secs": 228.938,
+   "file": "033_garage.ogg",
+   "sound": "SND_ELECTRONIC_GARAGE_KIDCUDI_DAYNNITE",
+   "weight": 1.0
+  },
+  {
+   "id": "music_electronic_kim_wetandwildedit",
+   "title": "WET & WILD",
+   "artist": "K.I.M.",
+   "secs": 246.758,
+   "file": "034_garage.ogg",
+   "sound": "SND_ELECTRONIC_GARAGE_KIM_WETANDWILDEDIT",
+   "weight": 1.0
+  },
+  {
+   "id": "music_electronic_kudu_letsfinish",
+   "title": "LET'S FINISH (SINDEN REMIX)",
+   "artist": "KUDU",
+   "secs": 233.386,
+   "file": "035_garage.ogg",
+   "sound": "SND_ELECTRONIC_GARAGE_KUDU_LETSFINISH",
+   "weight": 1.0
+  },
+  {
+   "id": "music_electronic_mattherdman_wastedintellect",
+   "title": "WASTED INTELLECT",
+   "artist": "MATT HERDMAN",
+   "secs": 154.288,
+   "file": "036_garage.ogg",
+   "sound": "SND_ELECTRONIC_GARAGE_MATTHERDMAN_WASTEDINTELLECT",
+   "weight": 1.0
+  },
+  {
+   "id": "music_electronic_santogold_lesartistes",
+   "title": "L.E.S. ARTISTES (SWITCH REMIX)",
+   "artist": "SANTOGOLD",
+   "secs": 214.142,
+   "file": "037_garage.ogg",
+   "sound": "SND_ELECTRONIC_GARAGE_SANTOGOLD_LESARTISTES",
+   "weight": 1.0
+  },
+  {
+   "id": "music_electronic_sebastiaan_momy",
+   "title": "MOMY",
+   "artist": "SEBASTIAN",
+   "secs": 190.764,
+   "file": "038_garage.ogg",
+   "sound": "SND_ELECTRONIC_GARAGE_SEBASTIAAN_MOMY",
+   "weight": 1.0
+  },
+  {
+   "id": "music_electronic_southrakkascrew_madagain",
+   "title": "MAD AGAIN (BOY 8 BIT REMIX)",
+   "artist": "SOUTH RAKKAS CREW",
+   "secs": 183.839,
+   "file": "039_garage.ogg",
+   "sound": "SND_ELECTRONIC_GARAGE_SOUTHRAKKASCREW_MADAGAIN",
+   "weight": 1.0
+  },
+  {
+   "id": "music_electronic_thepresets_kickingandscreaming",
+   "title": "KICKING AND SCREAMING",
+   "artist": "THE PRESETS",
+   "secs": 201.031,
+   "file": "041_garage.ogg",
+   "sound": "SND_ELECTRONIC_GARAGE_THEPRESETS_KICKINGANDSCREAMING",
+   "weight": 1.0
+  },
+  {
+   "id": "music_electronic_wolfganggartner_montezuma",
+   "title": "MONTEZUMA",
+   "artist": "WOLFGANG GARTNER",
+   "secs": 246.999,
+   "file": "043_garage.ogg",
+   "sound": "SND_ELECTRONIC_GARAGE_WOLFGANGGARTNER_MONTEZUMA",
+   "weight": 1.0
+  },
+  {
+   "id": "music_hardrock_33hz_ifeelalive",
+   "title": "I FEEL ALIVE (MING MIX)",
+   "artist": "33 HZ",
+   "secs": 301.713,
+   "file": "000_garage.ogg",
+   "sound": "SND_HARD_ROCK_GARAGE_33HZ_IFEELALIVE",
+   "weight": 1.0
+  },
+  {
+   "id": "music_hardrock_agentelf_lostincontrol",
+   "title": "LOST IN CONTROL",
+   "artist": "AGENT ELF",
+   "secs": 245.416,
+   "file": "001_garage.ogg",
+   "sound": "SND_HARD_ROCK_GARAGE_AGENTELF_LOSTINCONTROL",
+   "weight": 1.0
+  },
+  {
+   "id": "music_hardrock_asilaydying_nothingleft",
+   "title": "NOTHING LEFT",
+   "artist": "AS I LAY DYING",
+   "secs": 223.653,
+   "file": "002_garage.ogg",
+   "sound": "SND_HARD_ROCK_GARAGE_ASILAYDYING_NOTHINGLEFT",
+   "weight": 1.0
+  },
+  {
+   "id": "music_hardrock_darkermylove_waves",
+   "title": "WAVES",
+   "artist": "DARKER MY LOVE",
+   "secs": 135.027,
+   "file": "003_garage.ogg",
+   "sound": "SND_HARD_ROCK_GARAGE_DARKERMYLOVE_WAVES",
+   "weight": 1.0
+  },
+  {
+   "id": "music_hardrock_disturbed_indestructible",
+   "title": "INDESTRUCTIBLE",
+   "artist": "DISTURBED",
+   "secs": 232.71,
+   "file": "004_garage.ogg",
+   "sound": "SND_HARD_ROCK_GARAGE_DISTURBED_INDESTRUCTIBLE",
+   "weight": 1.0
+  },
+  {
+   "id": "music_hardrock_evilnine_twisttheknife",
+   "title": "TWIST THE KNIFE",
+   "artist": "EVIL NINE FEAT. EMILY BREEZE",
+   "secs": 206.187,
+   "file": "005_garage.ogg",
+   "sound": "SND_HARD_ROCK_GARAGE_EVILNINE_TWISTTHEKNIFE",
+   "weight": 1.0
+  },
+  {
+   "id": "music_hardrock_feeder_missyou",
+   "title": "MISS YOU",
+   "artist": "FEEDER",
+   "secs": 179.117,
+   "file": "006_garage.ogg",
+   "sound": "SND_HARD_ROCK_GARAGE_FEEDER_MISSYOU",
+   "weight": 1.0
+  },
+  {
+   "id": "music_hardrock_nin_1000000",
+   "title": "1,000,000",
+   "artist": "NIN",
+   "secs": 176.762,
+   "file": "007_garage.ogg",
+   "sound": "SND_HARD_ROCK_GARAGE_NIN_1000000",
+   "weight": 1.0
+  },
+  {
+   "id": "music_hardrock_nin_discipline",
+   "title": "DISCIPLINE",
+   "artist": "NIN",
+   "secs": 259.184,
+   "file": "008_garage.ogg",
+   "sound": "SND_HARD_ROCK_GARAGE_NIN_DISCIPLINE",
+   "weight": 1.0
+  },
+  {
+   "id": "music_hardrock_shinedown_cryforhelp",
+   "title": "CRY FOR HELP",
+   "artist": "SHINEDOWN",
+   "secs": 198.245,
+   "file": "009_garage.ogg",
+   "sound": "SND_HARD_ROCK_GARAGE_SHINEDOWN_CRYFORHELP",
+   "weight": 1.0
+  },
+  {
+   "id": "music_hardrock_thefever_eyesontheroad",
+   "title": "EYES ON THE ROAD",
+   "artist": "THE FEVER",
+   "secs": 147.841,
+   "file": "010_garage.ogg",
+   "sound": "SND_HARD_ROCK_GARAGE_THEFEVER_EYESONTHEROAD",
+   "weight": 1.0
+  },
+  {
+   "id": "music_hardrock_thesubways_kalifornia",
+   "title": "KALIFORNIA",
+   "artist": "THE SUBWAYS",
+   "secs": 173.522,
+   "file": "011_garage.ogg",
+   "sound": "SND_HARD_ROCK_GARAGE_THESUBWAYS_KALIFORNIA",
+   "weight": 1.0
+  },
+  {
+   "id": "music_hardrock_thevines_getout",
+   "title": "GET OUT",
+   "artist": "THE VINES",
+   "secs": 126.154,
+   "file": "012_garage.ogg",
+   "sound": "SND_HARD_ROCK_GARAGE_THEVINES_GETOUT",
+   "weight": 1.0
+  },
+  {
+   "id": "music_hardrock_wearewolves_psychickids",
+   "title": "PSYCHIC KIDS",
+   "artist": "WE ARE WOLVES",
+   "secs": 253.397,
+   "file": "013_garage.ogg",
+   "sound": "SND_HARD_ROCK_GARAGE_WEAREWOLVES_PSYCHICKIDS",
+   "weight": 1.0
+  },
+  {
+   "id": "music_hiphop_evilnine_crooked",
+   "title": "CROOKED",
+   "artist": "EVIL NINE FEAT. AESOP ROCK",
+   "secs": 225.911,
+   "file": "059_garage.ogg",
+   "sound": "SND_HIPHOP_GARAGE_EVILNINE_CROOKED",
+   "weight": 1.0
+  },
+  {
+   "id": "music_hiphop_gunit_straightouttasouthside",
+   "title": "STRAIGHT OUTTA SOUTHSIDE",
+   "artist": "G UNIT",
+   "secs": 145.775,
+   "file": "061_garage.ogg",
+   "sound": "SND_HIPHOP_GARAGE_GUNIT_STRAIGHTOUTTASOUTHSIDE",
+   "weight": 1.0
+  },
+  {
+   "id": "music_hiphop_jmill_likedat",
+   "title": "LIKE DAT",
+   "artist": "J MILL",
+   "secs": 257.358,
+   "file": "062_garage.ogg",
+   "sound": "SND_HIPHOP_GARAGE_JMILL_LIKEDAT_CLEAN",
+   "weight": 1.0
+  },
+  {
+   "id": "music_hiphop_kidzinthehall_drivingdowntheblock",
+   "title": "DRIVING DOWN THE BLOCK (LOW END THEORY)",
+   "artist": "KIDZ IN THE HALL FEAT. MASTA ACE",
+   "secs": 243.307,
+   "file": "063_garage.ogg",
+   "sound": "SND_HIPHOP_GARAGE_KIDZINTHEHALL_DRIVINGDOWNTHEBLOCK",
+   "weight": 1.0
+  },
+  {
+   "id": "music_hiphop_nas_slyfox",
+   "title": "SLY FOX",
+   "artist": "NAS",
+   "secs": 225.93,
+   "file": "066_garage.ogg",
+   "sound": "SND_HIPHOP_GARAGE_NAS_SLYFOX",
+   "weight": 1.0
+  },
+  {
+   "id": "music_hiphop_techn9ne_everybodymove",
+   "title": "EVERYBODY MOVE",
+   "artist": "TECH N9NE",
+   "secs": 217.56,
+   "file": "068_garage.ogg",
+   "sound": "SND_HIPHOP_GARAGE_TECHN9NE_EVERYBODYMOVE",
+   "weight": 1.0
+  },
+  {
+   "id": "music_hiphop_thecoolkids_whatitis",
+   "title": "WHAT IT IS",
+   "artist": "THE COOL KIDS",
+   "secs": 147.73,
+   "file": "069_garage.ogg",
+   "sound": "SND_HIPHOP_GARAGE_THECOOLKIDS_WHATITIS",
+   "weight": 1.0
+  },
+  {
+   "id": "music_hiphop_youngjeezy_puton",
+   "title": "PUT ON",
+   "artist": "YOUNG JEEZY FEAT. KANYE WEST",
+   "secs": 254.752,
+   "file": "070_garage.ogg",
+   "sound": "SND_HIPHOP_GARAGE_YOUNGJEEZY_PUTON",
+   "weight": 1.0
+  },
+  {
+   "id": "music_rock_beck_timebomb",
+   "title": "TIMEBOMB",
+   "artist": "BECK",
+   "secs": 167.826,
+   "file": "014_garage.ogg",
+   "sound": "SND_ROCK_GARAGE_BECK_TIMEBOMB",
+   "weight": 1.0
+  },
+  {
+   "id": "music_rock_blackkids_partietraumatic",
+   "title": "PARTIE TRAUMATIC",
+   "artist": "BLACK KIDS",
+   "secs": 162.122,
+   "file": "015_garage.ogg",
+   "sound": "SND_ROCK_GARAGE_BLACKKIDS_PARTIETRAUMATIC",
+   "weight": 1.0
+  },
+  {
+   "id": "music_rock_blocparty_mercury",
+   "title": "MERCURY",
+   "artist": "BLOC PARTY",
+   "secs": 216.082,
+   "file": "016_garage.ogg",
+   "sound": "SND_ROCK_GARAGE_BLOCPARTY_MERCURY",
+   "weight": 1.0
+  },
+  {
+   "id": "music_rock_css_ratisdead",
+   "title": "RAT IS DEAD",
+   "artist": "CSS",
+   "secs": 197.195,
+   "file": "017_garage.ogg",
+   "sound": "SND_ROCK_GARAGE_CSS_RATISDEAD",
+   "weight": 1.0
+  },
+  {
+   "id": "music_rock_dukesofwindsor_inthewild",
+   "title": "IN THE WILD",
+   "artist": "DUKES OF WINDSOR",
+   "secs": 154.997,
+   "file": "018_garage.ogg",
+   "sound": "SND_ROCK_GARAGE_DUKESOFWINDSOR_INTHEWILD",
+   "weight": 1.0
+  },
+  {
+   "id": "music_rock_eaglesofdeathmetal_iwannabeinla",
+   "title": "WANNABE IN L.A.",
+   "artist": "EAGLES OF DEATH METAL",
+   "secs": 122.006,
+   "file": "019_garage.ogg",
+   "sound": "SND_ROCK_GARAGE_EAGLESOFDEATHMETAL_IWANNABEINLA",
+   "weight": 1.0
+  },
+  {
+   "id": "music_rock_foals_mathletics",
+   "title": "MATHLETICS",
+   "artist": "FOALS",
+   "secs": 187.915,
+   "file": "020_garage.ogg",
+   "sound": "SND_ROCK_GARAGE_FOALS_MATHLETICS",
+   "weight": 1.0
+  },
+  {
+   "id": "music_rock_gliss_bluesky",
+   "title": "BLUE SKY",
+   "artist": "GLISS",
+   "secs": 187.641,
+   "file": "021_garage.ogg",
+   "sound": "SND_ROCK_GARAGE_GLISS_BLUESKY",
+   "weight": 1.0
+  },
+  {
+   "id": "music_rock_mgmt_electricfeel",
+   "title": "ELECTRIC FEEL (JUSTICE REMIX)",
+   "artist": "MGMT",
+   "secs": 305.173,
+   "file": "022_garage.ogg",
+   "sound": "SND_ROCK_GARAGE_MGMT_ELECTRICFEEL",
+   "weight": 1.0
+  },
+  {
+   "id": "music_rock_noage_sleeperhold",
+   "title": "SLEEPER HOLD",
+   "artist": "NO AGE",
+   "secs": 145.823,
+   "file": "023_garage.ogg",
+   "sound": "SND_ROCK_GARAGE_NOAGE_SLEEPERHOLD",
+   "weight": 1.0
+  },
+  {
+   "id": "music_rock_primalscream_suicidebomb",
+   "title": "SUICIDE BOMB",
+   "artist": "PRIMAL SCREAM",
+   "secs": 312.086,
+   "file": "024_garage.ogg",
+   "sound": "SND_ROCK_GARAGE_PRIMALSCREAM_SUICIDEBOMB",
+   "weight": 1.0
+  },
+  {
+   "id": "music_rock_socialdistortion_reachforthesky",
+   "title": "REACH FOR THE SKY",
+   "artist": "SOCIAL DISTORTION",
+   "secs": 201.131,
+   "file": "025_garage.ogg",
+   "sound": "SND_ROCK_GARAGE_SOCIALDISTORTION_REACHFORTHESKY",
+   "weight": 1.0
+  },
+  {
+   "id": "music_rock_thewhip_trash",
+   "title": "TRASH",
+   "artist": "THE WHIP",
+   "secs": 379.819,
+   "file": "026_garage.ogg",
+   "sound": "SND_ROCK_GARAGE_THEWHIP_TRASH",
+   "weight": 1.0
+  },
+  {
+   "id": "music_rock_tillyandthewall_potkettleblack",
+   "title": "POT KETTLE BLACK",
+   "artist": "TILLY AND THE WALL",
+   "secs": 170.397,
+   "file": "027_garage.ogg",
+   "sound": "SND_ROCK_GARAGE_TILLYANDTHEWALL_POTKETTLEBLACK",
+   "weight": 1.0
+  },
+  {
+   "id": "music_electronic_wolfcub_targets",
+   "title": "TARGETS (MINOTAUR SHOCK REMIX)",
+   "artist": "WOLF & CUB",
+   "secs": 197.416,
+   "file": "042_garage.ogg",
+   "sound": "SND_ROCK_GARAGE_WOLFCUB_TARGETS",
+   "weight": 1.0
+  },
+  {
+   "id": "music_rock_youngandrestless_policepolice",
+   "title": "POLICE POLICE",
+   "artist": "YOUNG & RESTLESS",
+   "secs": 242.115,
+   "file": "028_garage.ogg",
+   "sound": "SND_ROCK_GARAGE_YOUNGANDRESTLESS_POLICEPOLICE",
+   "weight": 1.0
+  },
+  {
+   "id": "music_techno_alexdolby_smokinmountain",
+   "title": "SMOKIN MOUNTAIN",
+   "artist": "ALEX DOLBY",
+   "secs": 229.465,
+   "file": "045_garage.ogg",
+   "sound": "SND_TECHNO_GARAGE_ALEXDOLBY_SMOKINMOUNTAIN",
+   "weight": 1.0
+  },
+  {
+   "id": "music_techno_alexgopher_belmondo",
+   "title": "BELMONDO (THE SUBS EXCALIBUR REMIX)",
+   "artist": "ALEX GOPHER",
+   "secs": 255.713,
+   "file": "046_garage.ogg",
+   "sound": "SND_TECHNO_GARAGE_ALEXGOPHER_BELMONDO",
+   "weight": 1.0
+  },
+  {
+   "id": "music_techno_alexgopher_dust",
+   "title": "DUST",
+   "artist": "ALEX GOPHER",
+   "secs": 230.644,
+   "file": "047_garage.ogg",
+   "sound": "SND_TECHNO_GARAGE_ALEXGOPHER_DUST",
+   "weight": 1.0
+  },
+  {
+   "id": "music_eclectic_antiform_boomboxscrewfaceremix",
+   "title": "BOOMBOX (SCREWFACE REMIX)",
+   "artist": "ANTIFORM",
+   "secs": 247.596,
+   "file": "085_garage.ogg",
+   "sound": "SND_TECHNO_GARAGE_ANTIFORM_BOOMBOX",
+   "weight": 1.0
+  },
+  {
+   "id": "music_techno_dataworx_focus",
+   "title": "FOCUS",
+   "artist": "DATAWORX",
+   "secs": 254.887,
+   "file": "048_garage.ogg",
+   "sound": "SND_TECHNO_GARAGE_DATAWORX_FOCUS",
+   "weight": 1.0
+  },
+  {
+   "id": "music_techno_franzandshape_acceleration",
+   "title": "ACCELERATION",
+   "artist": "FRANZ & SHAPE",
+   "secs": 188.035,
+   "file": "049_garage.ogg",
+   "sound": "SND_TECHNO_GARAGE_FRANZANDSHAPE_ACCELERATION",
+   "weight": 1.0
+  },
+  {
+   "id": "music_techno_johnacquavivaandoliviergiacomotto_sofaking",
+   "title": "SOFA KING (FRESCO REMIX)",
+   "artist": "JOHN ACQUAVIVA & OLIVIER GIACOMOTTO",
+   "secs": 184.598,
+   "file": "050_garage.ogg",
+   "sound": "SND_TECHNO_GARAGE_JOHNACQUAVIVAANDOLIVIERGIACOMOTTO_SOFAKING",
+   "weight": 1.0
+  },
+  {
+   "id": "music_techno_johnacquavivaandoliviergiacomotto_toocool4skool",
+   "title": "TOO COOL 4 SKOOL (JONNY LEXXS REMIX)",
+   "artist": "JOHN ACQUAVIVA & OLIVIER GIACOMOTTO",
+   "secs": 198.267,
+   "file": "051_garage.ogg",
+   "sound": "SND_TECHNO_GARAGE_JOHNACQUAVIVAANDOLIVIERGIACOMOTTO_TOOCOOL4SKOOL",
+   "weight": 1.0
+  },
+  {
+   "id": "music_techno_johnacquavivaandoliviergiacomottoe_gooddopaminermx",
+   "title": "GOOD (DOPAMINE REMIX)",
+   "artist": "JOHN ACQUAVIVA & OLIVIER GIACOMOTTO",
+   "secs": 198.42,
+   "file": "052_garage.ogg",
+   "sound": "SND_TECHNO_GARAGE_JOHNACQUAVIVAANDOLIVIERGIACOMOTTOE_GOOD",
+   "weight": 1.0
+  },
+  {
+   "id": "music_techno_kavinsky_wayfarer",
+   "title": "WAYFARER",
+   "artist": "KAVINSKY",
+   "secs": 224.915,
+   "file": "053_garage.ogg",
+   "sound": "SND_TECHNO_GARAGE_KAVINSKY_WAYFARER",
+   "weight": 1.0
+  },
+  {
+   "id": "music_techno_kiddub_futureshock",
+   "title": "FUTURE SHOCK (JOHN ACQUAVIVA EDIT)",
+   "artist": "KID DUB",
+   "secs": 224.992,
+   "file": "054_garage.ogg",
+   "sound": "SND_TECHNO_GARAGE_KIDDUB_FUTURESHOCK",
+   "weight": 1.0
+  },
+  {
+   "id": "music_techno_modeselektor_theblackblock",
+   "title": "THE BLACK BLOCK",
+   "artist": "MODESELEKTOR",
+   "secs": 178.599,
+   "file": "055_garage.ogg",
+   "sound": "SND_TECHNO_GARAGE_MODESELEKTOR_THEBLACKBLOCK",
+   "weight": 1.0
+  },
+  {
+   "id": "music_techno_modeselektor_thewhiteflash",
+   "title": "THE WHITE FLASH (TRENTEMOLLER REMIX)",
+   "artist": "MODESELEKTOR FEAT. THOM YORKE",
+   "secs": 317.49,
+   "file": "056_garage.ogg",
+   "sound": "SND_TECHNO_GARAGE_MODESELEKTOR_THEWHITEFLASH",
+   "weight": 1.0
+  },
+  {
+   "id": "music_techno_oliviergiacomotto_wasabiontop",
+   "title": "WASABI ON TOP",
+   "artist": "OLIVIER GIACOMOTTO",
+   "secs": 209.974,
+   "file": "057_garage.ogg",
+   "sound": "SND_TECHNO_GARAGE_OLIVIERGIACOMOTTO_WASABIONTOP",
+   "weight": 1.0
+  },
+  {
+   "id": "music_westcoastrap_busyp_toprotectandentertain",
+   "title": "TO PROTECT AND ENTERTAIN",
+   "artist": "BUSY P FEAT. MURS",
+   "secs": 173.679,
+   "file": "073_garage.ogg",
+   "sound": "SND_WEST_COAST_RAP_GARAGE__SND_WESTCOASTRAP_BUSYP_TOPROTECTANDENTERTAIN",
+   "weight": 1.0
+  },
+  {
+   "id": "music_westcoastrap_icecube_gangstarapmademedoit",
+   "title": "GANGSTA RAP MADE ME DO IT",
+   "artist": "ICE CUBE",
+   "secs": 282.753,
+   "file": "076_garage.ogg",
+   "sound": "SND_WEST_COAST_RAP_GARAGE__SND_WESTCOASTRAP_ICECUBE_GANGSTARAPMADEMEDOIT",
+   "weight": 1.0
+  },
+  {
+   "id": "music_westcoastrap_randamluck_12hitem",
+   "title": "1,2 HIT 'EM",
+   "artist": "RANDAM LUCK",
+   "secs": 200.664,
+   "file": "079_garage.ogg",
+   "sound": "SND_WEST_COAST_RAP_GARAGE__SND_WESTCOASTRAP_RANDAMLUCK_12HITEM",
+   "weight": 1.0
+  },
+  {
+   "id": "music_hiphop_dopenixon_thewaitisover",
+   "title": "THE WAIT IS OVER",
+   "artist": "DOAP NIXON",
+   "secs": 216.364,
+   "file": "058_garage.ogg",
+   "sound": "SND_HIPHOP_GARAGE_DOPENIXON_THEWAITISOVER",
+   "weight": 1.0
+  },
+  {
+   "id": "music_hiphop_getcool_go",
+   "title": "GO",
+   "artist": "GET COOL",
+   "secs": 217.268,
+   "file": "060_garage.ogg",
+   "sound": "SND_HIPHOP_GARAGE_GETCOOL_GO",
+   "weight": 1.0
+  },
+  {
+   "id": "music_hiphop_maino_hihater",
+   "title": "HI HATER",
+   "artist": "MAINO",
+   "secs": 216.752,
+   "file": "064_garage.ogg",
+   "sound": "SND_HIPHOP_GARAGE_MAINO_HIHATER",
+   "weight": 1.0
+  },
+  {
+   "id": "music_hiphop_nas_hero",
+   "title": "HERO",
+   "artist": "NAS FEAT. KERI HILSON",
+   "secs": 204.614,
+   "file": "065_garage.ogg",
+   "sound": "SND_HIPHOP_GARAGE_NAS_HERO",
+   "weight": 1.0
+  },
+  {
+   "id": "music_hiphop_reks_allinone",
+   "title": "ALL IN ONE",
+   "artist": "REKS",
+   "secs": 222.0,
+   "file": "067_garage.ogg",
+   "sound": "SND_HIPHOP_GARAGE_REKS_ALLINONE",
+   "weight": 1.0
+  },
+  {
+   "id": "music_westcoastrap_akwid_nohaymanera",
+   "title": "NO HAY MANERA (JASON ROBERTS REMIX)",
+   "artist": "AKWID",
+   "secs": 199.413,
+   "file": "071_garage.ogg",
+   "sound": "SND_WESTCOASTRAP_GARAGE_AKWID_NOHAYMANERA",
+   "weight": 1.0
+  },
+  {
+   "id": "music_westcoastrap_bishoplamont_citylights",
+   "title": "CITY LIGHTS",
+   "artist": "BISHOP LAMONT FEAT. THE NEW ROYALES",
+   "secs": 234.196,
+   "file": "072_garage.ogg",
+   "sound": "SND_WESTCOASTRAP_GARAGE_BISHOPLAMONT_CITYLIGHTS",
+   "weight": 1.0
+  },
+  {
+   "id": "music_westcoastrap_murs_lookingfly",
+   "title": "LOOKING FLY",
+   "artist": "MURS FEAT. WILL.I.AM",
+   "secs": 249.62,
+   "file": "077_garage.ogg",
+   "sound": "SND_WESTCOASTRAP_GARAGE_MURS_LOOKINGFLY",
+   "weight": 1.0
+  },
+  {
+   "id": "music_westcoastrap_ozomatli_cityofangels",
+   "title": "CITY OF ANGELS",
+   "artist": "OZOMATLI",
+   "secs": 192.28,
+   "file": "078_garage.ogg",
+   "sound": "SND_WESTCOASTRAP_GARAGE_OZOMATLI_CITYOFANGELS",
+   "weight": 1.0
+  },
+  {
+   "id": "music_westcoastrap_snoopdogg_pressplay",
+   "title": "PRESS PLAY",
+   "artist": "SNOOP DOGG FEAT. KURUPT",
+   "secs": 228.84,
+   "file": "080_garage.ogg",
+   "sound": "SND_WESTCOASTRAP_GARAGE_SNOOPDOGG_PRESSPLAY",
+   "weight": 1.0
+  },
+  {
+   "id": "music_westcoastrap_tooshort_keepbouncin",
+   "title": "KEEP BOUNCIN'",
+   "artist": "TOO $HORT FEAT. SNOOP DOGG & WILL.I.AM",
+   "secs": 249.089,
+   "file": "082_garage.ogg",
+   "sound": "SND_WESTCOASTRAP_GARAGE_TOOSHORT_KEEPBOUNCIN",
+   "weight": 1.0
+  },
+  {
+   "id": "music_westcoastrap_youngmaylay_youaintuh",
+   "title": "YOU AIN'T UH",
+   "artist": "YOUNG MAYLAY",
+   "secs": 227.272,
+   "file": "084_garage.ogg",
+   "sound": "SND_WESTCOASTRAP_GARAGE_YOUNGMAYLAY_YOUAINTUH",
+   "weight": 1.0
+  },
+  {
+   "id": "music_westcoastrap_wc_westcoastvoodoo",
+   "title": "WEST COAST VOODOO",
+   "artist": "WC",
+   "secs": 200.882,
+   "file": "083_garage.ogg",
+   "sound": "SND_WEST_COAST_RAP_GARAGE__SND_WESTCOASTRAP_WC_WESTCOASTVOODOO",
+   "weight": 1.0
+  },
+  {
+   "id": "music_westcoastrap_thegame_bigdreams",
+   "title": "BIG DREAMS",
+   "artist": "THE GAME",
+   "secs": 271.302,
+   "file": "081_garage.ogg",
+   "sound": "SND_WEST_COAST_RAP_GARAGE__SND_WESTCOASTRAP_THEGAME_BIGDREAMS",
+   "weight": 1.0
+  },
+  {
+   "id": "music_westcoastrap_evidence_letyourselfgo",
+   "title": "LET YOURSELF GO",
+   "artist": "EVIDENCE",
+   "secs": 202.769,
+   "file": "075_garage.ogg",
+   "sound": "SND_WEST_COAST_RAP_GARAGE__SND_WESTCOASTRAP_EVIDENCE_LETYOURSELFGO",
+   "weight": 1.0
+  },
+  {
+   "id": "music_westcoastrap_djfellifel_getbuckinhere",
+   "title": "GET BUCK IN HERE",
+   "artist": "DJ FELLI FEL",
+   "secs": 210.129,
+   "file": "074_garage.ogg",
+   "sound": "SND_WEST_COAST_RAP_GARAGE__SND_WESTCOASTRAP_DJFELLIFEL_GETBUCKINHERE",
+   "weight": 1.0
+  }
+ ]
+}
